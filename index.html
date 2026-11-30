@@ -1,1325 +1,1112 @@
-﻿<!DOCTYPE HTML>
-<html lang="pt">
+<!DOCTYPE HTML>
+<html lang="pt-BR">
 <head>
-    <title>Francisco Bahia Pena · Melhoria Contínua e IA Aplicada</title>
+    <title>Francisco Bahia Pena · Consultor de Processos e Projetos | IA Aplicada</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Página profissional de Francisco Bahia Pena. Especialista em Melhoria Contínua e IA Aplicada | Lean Six Sigma Black Belt | Soluções Digitais." />
-    <meta name="theme-color" content="#05111A" />
+    <meta name="description" content="Consultor de Processos e Projetos. Transformação digital, automação e IA aplicada, Lean Six Sigma Black Belt, excelência operacional e PMO. Resultado medido em saúde, serviços e indústria." />
+    <meta name="theme-color" content="#f7f7f2" />
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-    <link rel="canonical" href="https://portfolio-liard-tau-ywgbdxtfhx.vercel.app" />
+    <link rel="canonical" href="https://francisco-pena-lean-ia.vercel.app" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Francisco Bahia Pena · Melhoria Contínua e IA Aplicada" />
-    <meta property="og:description" content="Especialista em Melhoria Contínua e IA Aplicada | Lean Six Sigma Black Belt | Soluções Digitais." />
+    <meta property="og:title" content="Francisco Bahia Pena · Consultor de Processos e Projetos | IA Aplicada" />
+    <meta property="og:description" content="Consultor de Processos e Projetos. Transformação digital, automação e IA aplicada, Lean Six Sigma Black Belt, excelência operacional e PMO. Resultado medido em saúde, serviços e indústria." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://portfolio-liard-tau-ywgbdxtfhx.vercel.app" />
-    <meta property="og:image" content="https://portfolio-liard-tau-ywgbdxtfhx.vercel.app/images/og-hero.jpg" />
+    <meta property="og:url" content="https://francisco-pena-lean-ia.vercel.app" />
+    <meta property="og:image" content="https://francisco-pena-lean-ia.vercel.app/images/og-hero.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Francisco Bahia Pena · Melhoria Contínua e IA Aplicada" />
-    <meta name="twitter:description" content="Especialista em Melhoria Contínua e IA Aplicada | Lean Six Sigma Black Belt | Soluções Digitais." />
-    <meta name="twitter:image" content="https://portfolio-liard-tau-ywgbdxtfhx.vercel.app/images/og-hero.jpg" />
-
-    <!-- Google Fonts: Archivo (display) + Inter (body) + JetBrains Mono (numbers) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <meta name="twitter:title" content="Francisco Bahia Pena · Consultor de Processos e Projetos | IA Aplicada" />
+    <meta name="twitter:description" content="Consultor de Processos e Projetos. Transformação digital, automação e IA aplicada, Lean Six Sigma Black Belt, excelência operacional e PMO. Resultado medido em saúde, serviços e indústria." />
+    <meta name="twitter:image" content="https://francisco-pena-lean-ia.vercel.app/images/og-hero.jpg" />
 
     <style>
-        /* ======================================
-           Tokens — sistema LUZ (dark)
-        ====================================== */
-        :root {
-            --bg:            #05111A;
-            --bg-2:          #071722;
-            --surface:       #0A1C26;
-            --surface-2:     #0C2029;
-            --line:          #163039;
-            --line-soft:     #1A3039;
-            --muted:         #6E8893;
-            --text:          #EEE8DC;
-            --text-dim:      #B9C4C9;
-            --teal:          #34C9B6;
-            --teal-deep:     #1AA193;
-            --amber:         #FFB442;
-            --peak:          #FFF4E0;
-
-            --font-display: 'Archivo', system-ui, sans-serif;
-            --font-body:    'Inter', system-ui, sans-serif;
-            --font-mono:    'JetBrains Mono', ui-monospace, monospace;
-
-            --header-height: 76px;
-            --radius: 14px;
-            --radius-sm: 10px;
-            --maxw: 1200px;
-
-            --ease-out:    cubic-bezier(0.23, 1, 0.32, 1);
-            --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
-
-            --shadow: 0 18px 50px -20px rgba(0,0,0,0.7);
-            --glow: radial-gradient(60% 60% at 50% 40%, rgba(255,244,224,0.10) 0%, rgba(255,180,66,0.08) 30%, rgba(52,201,182,0.06) 55%, rgba(26,161,147,0) 75%);
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        html { scroll-behavior: smooth; font-size: 16px; scroll-padding-top: calc(var(--header-height) + 1rem); color-scheme: dark; }
-
-        body {
-            font-family: var(--font-body);
-            line-height: 1.65;
-            color: var(--text-dim);
-            background-color: var(--bg);
-            overflow-x: clip;
-            padding-top: var(--header-height);
-            -webkit-font-smoothing: antialiased;
-            text-rendering: optimizeLegibility;
-        }
-
-        /* Textura sutil de grão + campo de luz no fundo */
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            background: var(--glow);
-            pointer-events: none;
-            z-index: 0;
-            opacity: 0.9;
-        }
-
-        img { max-width: 100%; height: auto; display: block; }
-
-        a { color: inherit; }
-
-        ::selection { background: var(--teal); color: var(--bg); }
-
-        :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
-
-        .container {
-            max-width: var(--maxw);
-            margin: 0 auto;
-            padding: 0 1.75rem;
-            width: 100%;
-            position: relative;
-            z-index: 1;
-        }
-
-        .eyebrow {
-            font-family: var(--font-mono);
-            font-size: 0.74rem;
-            letter-spacing: 0.22em;
-            text-transform: uppercase;
-            color: var(--teal);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-        }
-        .eyebrow::before {
-            content: '';
-            width: 22px; height: 1px;
-            background: var(--teal);
-            opacity: 0.7;
-        }
-
-        .section-title {
-            font-family: var(--font-display);
-            font-weight: 800;
-            text-wrap: balance;
-            font-size: clamp(1.8rem, 3.2vw, 2.6rem);
-            color: var(--text);
-            letter-spacing: -0.02em;
-            line-height: 1.1;
-            margin: 0.9rem 0 0;
-        }
-
-        .section-head { margin-bottom: 3rem; max-width: 720px; }
-        .section-head p { margin-top: 0.9rem; color: var(--muted); font-size: 1.02rem; }
-
-        section { padding: 5.5rem 0; position: relative; z-index: 1; }
-        section + section { border-top: 1px solid var(--line-soft); }
-
-        .sr-only {
-            position: absolute; width: 1px; height: 1px; padding: 0;
-            margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0;
-        }
-
-        .skip-link {
-            position: absolute; left: -9999px; top: 0; z-index: 2000;
-            background: var(--teal); color: var(--bg); font-weight: 600;
-            padding: 0.6rem 1.1rem; border-radius: 0 0 10px 0; text-decoration: none;
-        }
-        .skip-link:focus { left: 0; }
-
-        /* ======================================
-           Header / Nav
-        ====================================== */
-        #header {
-            position: fixed; top: 0; left: 0; width: 100%;
-            height: var(--header-height);
-            background: rgba(5, 17, 26, 0.72);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--line-soft);
-            z-index: 1000;
-        }
-        .header-container {
-            max-width: var(--maxw); margin: 0 auto; padding: 0 1.75rem;
-            display: flex; justify-content: space-between; align-items: center; height: 100%;
-        }
-        .logo {
-            font-family: var(--font-display);
-            font-size: 1.15rem; font-weight: 800; letter-spacing: -0.01em;
-            color: var(--text); text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;
-        }
-        .logo .dot { color: var(--amber); }
-        .nav-main { display: flex; align-items: center; gap: 2.5rem; }
-        .nav-links { display: flex; gap: 1.9rem; list-style: none; }
-        .nav-link {
-            color: var(--text-dim); text-decoration: none;
-            font-size: 0.92rem; font-weight: 500; padding: 0.4rem 0;
-            position: relative; transition: color 200ms var(--ease-out);
-        }
-        .nav-link::after {
-            content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1.5px;
-            background: var(--teal); transition: width 220ms var(--ease-out);
-        }
-        .nav-link:hover, .nav-link:focus-visible { color: var(--text); }
-        .nav-link:hover::after, .nav-link:focus-visible::after { width: 100%; }
-
-        .language-selector {
-            display: flex; align-items: center; gap: 0.6rem;
-            padding-left: 1.6rem; border-left: 1px solid var(--line);
-        }
-        .language-btn {
-            background: none; border: none; padding: 3px; cursor: pointer;
-            opacity: 0.45; transition: opacity 200ms var(--ease-out), transform 160ms var(--ease-out);
-            border-radius: 5px; line-height: 0;
-        }
-        .language-btn img { width: 22px; height: 22px; border-radius: 3px; }
-        .language-btn.active { opacity: 1; box-shadow: 0 0 0 1.5px var(--teal); }
-        .language-btn:active { transform: scale(0.9); }
-
-        .nav-toggle {
-            display: none; flex-direction: column; gap: 5px; background: none;
-            border: none; cursor: pointer; padding: 0.5rem; z-index: 1001;
-        }
-        .nav-toggle span {
-            display: block; width: 24px; height: 2px; background: var(--text);
-            transition: transform 220ms var(--ease-out), opacity 220ms var(--ease-out); transform-origin: center;
-        }
-
-        @media screen and (max-width: 820px) {
-            .nav-toggle { display: flex; }
-            .nav-main {
-                display: none; position: fixed; top: var(--header-height); left: 0;
-                width: 100%; height: calc(100vh - var(--header-height));
-                background: var(--bg-2); padding: 2.5rem 1.5rem; flex-direction: column;
-                justify-content: flex-start; gap: 2rem; border-top: 1px solid var(--line-soft);
-            }
-            .nav-main.active { display: flex; }
-            .nav-links { flex-direction: column; align-items: flex-start; gap: 1.5rem; font-size: 1.1rem; }
-            .language-selector { padding: 1.5rem 0 0; border-left: none; border-top: 1px solid var(--line); width: 100%; }
-            .nav-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-            .nav-toggle.active span:nth-child(2) { opacity: 0; }
-            .nav-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-        }
-
-        /* ======================================
-           Hero
-        ====================================== */
-        .hero { padding-top: 4.5rem; padding-bottom: 4.5rem; border-top: none; position: relative; overflow: hidden; }
-        .hero-bg {
-            position: absolute; inset: 0; z-index: 0; pointer-events: none;
-            background: url('images/hero-bg.webp') center/cover no-repeat;
-            opacity: 0.5;
-            -webkit-mask-image: radial-gradient(120% 100% at 70% 40%, #000 30%, transparent 85%);
-            mask-image: radial-gradient(120% 100% at 70% 40%, #000 30%, transparent 85%);
-        }
-        .hero-bg video {
-            position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
-        }
-        @media (prefers-reduced-motion: reduce) {
-            .hero-bg video { display: none; }
-        }
-        .hero-bg::after {
-            content: ''; position: absolute; inset: 0;
-            background: linear-gradient(180deg, rgba(5,17,26,0.35) 0%, rgba(5,17,26,0.75) 100%);
-        }
-        .hero-grid {
-            display: grid; grid-template-columns: 1.15fr 1fr; gap: 3.5rem; align-items: center;
-        }
-        .hero-title {
-            font-family: var(--font-display); font-weight: 900;
-            font-size: clamp(2.3rem, 5.2vw, 4rem); line-height: 1.04;
-            letter-spacing: -0.03em; color: var(--text); margin: 0;
-            text-wrap: balance;
-        }
-        .hero-title .hl { color: var(--teal); }
-        .hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 2.4rem; align-items: center; }
-
-        .btn {
-            display: inline-flex; align-items: center; gap: 0.6rem;
-            font-family: var(--font-body); font-weight: 600; font-size: 0.95rem;
-            padding: 0.8rem 1.35rem; border-radius: 999px; text-decoration: none;
-            border: 1px solid transparent; cursor: pointer;
-            transition: transform 160ms var(--ease-out), background 200ms var(--ease-out), border-color 200ms var(--ease-out), color 200ms var(--ease-out);
-        }
-        .btn:active { transform: scale(0.97); }
-        .btn-primary { background: var(--teal); color: #04231F; }
-        .btn-primary:hover { background: var(--peak); color: var(--bg); }
-
-        /* Botão de voz (voz clonada) */
-        .voice-btn {
-            display: inline-flex; align-items: center; gap: 0.7rem;
-            background: rgba(255,180,66,0.08); border: 1px solid rgba(255,180,66,0.3);
-            color: var(--amber); border-radius: 999px; padding: 0.72rem 1.15rem;
-            font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.06em;
-            cursor: pointer; transition: transform 160ms var(--ease-out), background 200ms var(--ease-out), border-color 200ms var(--ease-out);
-        }
-        .voice-btn:hover { background: rgba(255,180,66,0.14); border-color: var(--amber); }
-        .voice-btn:active { transform: scale(0.97); }
-        .voice-btn .bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
-        .voice-btn .bars i {
-            width: 2.5px; height: 5px; background: var(--amber); border-radius: 2px; display: block;
-        }
-        .voice-btn.playing .bars i { animation: eq 0.9s var(--ease-in-out) infinite; }
-        .voice-btn.playing .bars i:nth-child(2) { animation-delay: 0.15s; }
-        .voice-btn.playing .bars i:nth-child(3) { animation-delay: 0.3s; }
-        .voice-btn.playing .bars i:nth-child(4) { animation-delay: 0.45s; }
-        @keyframes eq { 0%,100% { height: 5px; } 50% { height: 14px; } }
-
-
-        .hero-portrait { position: relative; margin-top: -5.8rem; } /* centro da foto alinha com o título, não com o bloco título+CTA */
-        .hero-portrait .frame {
-            position: relative; border-radius: var(--radius); overflow: hidden;
-            border: 1px solid var(--line); box-shadow: var(--shadow);
-            aspect-ratio: 16/10;
-        }
-        .hero-portrait .frame img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.95) contrast(1.02); }
-        .hero-portrait .frame::after {
-            content: ''; position: absolute; inset: 0;
-            background: linear-gradient(180deg, rgba(5,17,26,0) 45%, rgba(5,17,26,0.55) 100%);
-        }
-        .hero-portrait .tag {
-            position: absolute; left: 1rem; right: 1rem; bottom: 1rem; z-index: 2;
-            font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.05em;
-            color: var(--peak); background: rgba(5,17,26,0.6); backdrop-filter: blur(6px);
-            border: 1px solid var(--line); padding: 0.45rem 0.9rem; border-radius: var(--radius-sm);
-            text-align: center; line-height: 1.6;
-        }
-        .hero-portrait .halo {
-            position: absolute; inset: -12% -12% -12% -12%; z-index: -1;
-            background: radial-gradient(45% 45% at 60% 35%, rgba(52,201,182,0.22), rgba(52,201,182,0) 70%);
-            filter: blur(10px);
-            animation: haloPulse 7s var(--ease-in-out) infinite;
-        }
-        @keyframes haloPulse { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; transform: scale(1.05); } }
-
-        @media screen and (max-width: 900px) {
-            .hero-grid { grid-template-columns: 1fr; gap: 2.75rem; }
-            .hero-portrait { margin-top: 0; }
-            .hero-portrait .tag { font-size: 0.66rem; letter-spacing: 0.03em; padding: 0.4rem 0.6rem; }
-        }
-
-        /* ======================================
-           Resultados na prática (timeline)
-        ====================================== */
-        .timeline { position: relative; max-width: 820px; }
-        .timeline::before {
-            content: ''; position: absolute; left: 7px; top: 8px; bottom: 8px;
-            width: 1.5px; background: linear-gradient(180deg, var(--teal) 0%, var(--line) 22%, var(--line) 100%);
-        }
-        .tl-item { position: relative; padding: 0 0 3rem 2.4rem; }
-        .tl-item:last-child { padding-bottom: 0; }
-        .tl-item::before {
-            content: ''; position: absolute; left: 0; top: 8px; width: 15px; height: 15px;
-            border-radius: 50%; background: var(--bg); border: 2px solid var(--teal); box-sizing: border-box;
-        }
-        .tl-period {
-            font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.16em;
-            text-transform: uppercase; color: var(--muted);
-        }
-        .tl-title {
-            font-family: var(--font-display); font-weight: 700; font-size: 1.3rem;
-            color: var(--text); letter-spacing: -0.01em; line-height: 1.2; margin: 0.45rem 0 0.2rem;
-        }
-        .tl-role {
-            font-family: var(--font-mono); font-size: 0.76rem; letter-spacing: 0.1em;
-            text-transform: uppercase; color: var(--teal);
-        }
-        .tl-text { color: var(--text-dim); font-size: 0.98rem; line-height: 1.65; margin-top: 0.7rem; max-width: 62ch; }
-        .tl-context { color: var(--muted); font-size: 0.95rem; line-height: 1.6; margin-top: 0.65rem; max-width: 64ch; }
-        .tl-bullets { list-style: none; margin-top: 0.8rem; display: flex; flex-direction: column; gap: 0.5rem; max-width: 68ch; }
-        .tl-bullets li { color: var(--text-dim); font-size: 0.95rem; line-height: 1.6; padding-left: 1.15rem; position: relative; }
-        .tl-bullets li::before {
-            content: ''; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px;
-            border-radius: 50%; background: var(--teal); opacity: 0.7;
-        }
-        .tl-bullets strong { color: var(--text); font-weight: 600; }
-        .tl-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 0.95rem; }
-        .tl-live {
-            font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.14em;
-            text-transform: uppercase; color: var(--muted); display: inline-flex; align-items: center; gap: 0.45rem;
-        }
-        .tl-live::before {
-            content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--teal);
-            box-shadow: 0 0 6px rgba(52,201,182,0.8);
-        }
-        .tl-link {
-            font-size: 0.86rem; font-weight: 500; color: var(--text-dim); text-decoration: none;
-            border: 1px solid var(--line); border-radius: 999px; padding: 0.35rem 0.85rem;
-            transition: border-color 200ms var(--ease-out), color 200ms var(--ease-out);
-        }
-        .tl-link:hover, .tl-link:focus-visible { border-color: var(--teal); color: var(--teal); }
-
-        /* ======================================
-           Sobre
-        ====================================== */
-        .about-section { padding: 4rem 0 4.5rem; } /* lê como "parte 2" do hero */
-        .about-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 3.5rem; align-items: center; }
-        .about-text .section-title { margin-bottom: 1.5rem; }
-        .about-grid .creds.reveal { transition-delay: 80ms; }
-        .about-text p { margin-bottom: 1.2rem; color: var(--text-dim); font-size: 1.05rem; }
-        .about-text p:last-child { margin-bottom: 0; }
-        .about-text strong { color: var(--text); font-weight: 600; }
-        .creds { display: flex; flex-direction: column; gap: 0.9rem; }
-        .creds.reveal .cred { opacity: 0; transform: translateY(10px); transition: opacity 450ms var(--ease-out), transform 450ms var(--ease-out), border-color 200ms var(--ease-out); }
-        .creds.reveal.visible .cred { opacity: 1; transform: none; }
-        .creds.reveal.visible .cred:nth-child(2) { transition-delay: 55ms; }
-        .creds.reveal.visible .cred:nth-child(3) { transition-delay: 110ms; }
-        .creds.reveal.visible .cred:nth-child(4) { transition-delay: 165ms; }
-        .creds.reveal.visible .cred:nth-child(5) { transition-delay: 220ms; }
-        @media (hover: hover) and (pointer: fine) {
-            .cred:hover { border-color: var(--line); transform: translateX(4px); transition-delay: 0ms; }
-        }
-        .cred {
-            display: flex; align-items: center; gap: 0.85rem; padding: 0.9rem 1.1rem;
-            background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius-sm);
-        }
-        .cred svg { color: var(--teal); width: 18px; height: 18px; flex-shrink: 0; }
-        .cred span { font-size: 0.92rem; color: var(--text-dim); }
-        @media screen and (max-width: 820px) { .about-grid { grid-template-columns: 1fr; gap: 2.25rem; } }
-
-        /* ======================================
-           Recomendações (carrossel)
-        ====================================== */
-        .recommendations-section { background: var(--bg-2); }
-        .recommendations-carousel { position: relative; margin: 3rem auto 0; padding: 0 3.5rem; overflow: hidden; }
-        .carousel-track { display: flex; align-items: stretch; gap: 1.5rem; transition: transform 500ms var(--ease-in-out); will-change: transform; }
-        .recommendation-card {
-            flex: 0 0 calc(33.333% - 1rem); min-width: calc(33.333% - 1rem);
-            background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius);
-            padding: 1.75rem; display: flex; flex-direction: column;
-            transition: border-color 240ms var(--ease-out);
-        }
-        @media (hover: hover) and (pointer: fine) {
-            .recommendation-card:hover { border-color: var(--line); }
-        }
-        .recommender-profile { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 1.25rem; }
-        .recommender-image {
-            width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
-            border: 1.5px solid var(--teal); display: flex; align-items: center; justify-content: center;
-            background: rgba(52,201,182,0.1); color: var(--teal);
-        }
-        .recommender-image img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
-        .recommender-name { color: var(--text); font-size: 1rem; font-weight: 600; font-family: var(--font-display); }
-        .recommender-role { color: var(--muted); font-size: 0.82rem; margin-top: 0.15rem; }
-        .recommendation-text {
-            color: var(--text-dim); line-height: 1.7; font-size: 0.94rem; margin: 0; font-style: italic;
-            flex: 1;
-        }
-
-        .carousel-button {
-            position: absolute; top: 50%; transform: translateY(-50%);
-            width: 42px; height: 42px; border-radius: 50%;
-            background: var(--surface); border: 1px solid var(--line);
-            color: var(--text); cursor: pointer; display: flex; align-items: center; justify-content: center;
-            transition: background 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); z-index: 10;
-        }
-        .carousel-button:hover { background: var(--teal); color: var(--bg); border-color: var(--teal); }
-        .carousel-button:active { transform: translateY(-50%) scale(0.94); }
-        .carousel-button.prev { left: 0; }
-        .carousel-button.next { right: 0; }
-        .carousel-indicators { display: flex; justify-content: center; gap: 0.35rem; margin-top: 1.6rem; }
-        /* alvo de toque >=24px; o ponto visível de 7px vem do background-clip no content-box */
-        .indicator {
-            width: 24px; height: 24px; padding: 8.5px; border-radius: 50%; border: none; cursor: pointer;
-            background-color: var(--muted); background-clip: content-box; opacity: 0.35;
-            transition: opacity 200ms var(--ease-out), background-color 200ms var(--ease-out), transform 200ms var(--ease-out);
-        }
-        .indicator.active { opacity: 1; background-color: var(--teal); transform: scale(1.15); }
-
-        @media screen and (max-width: 1024px) { .recommendation-card { flex: 0 0 calc(50% - 0.75rem); min-width: calc(50% - 0.75rem); } }
-        @media screen and (max-width: 680px) {
-            .recommendation-card { flex: 0 0 100%; min-width: 100%; }
-            .recommendations-carousel { padding: 0 2.75rem; }
-        }
-
-        /* ======================================
-           Habilidades
-        ====================================== */
-        .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
-        .skill-card {
-            background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius);
-            padding: 1.6rem; transition: border-color 240ms var(--ease-out), transform 240ms var(--ease-out);
-        }
-        @media (hover: hover) and (pointer: fine) {
-            .skill-card:hover { border-color: var(--line); transform: translateY(-3px); }
-        }
-        .skill-card .ico { width: 40px; height: 40px; border-radius: 10px; background: rgba(52,201,182,0.1); border: 1px solid rgba(52,201,182,0.25); display: flex; align-items: center; justify-content: center; color: var(--teal); margin-bottom: 1rem; }
-        .skill-card .ico svg { width: 20px; height: 20px; }
-        .btn svg { width: 16px; height: 16px; }
-        .carousel-button svg { width: 18px; height: 18px; }
-        .skill-card h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; color: var(--text); margin-bottom: 0.9rem; }
-        .skill-card ul { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
-        .skill-card li { color: var(--muted); font-size: 0.9rem; padding-left: 1.1rem; position: relative; }
-        .skill-card li::before { content: ''; position: absolute; left: 0; top: 0.6em; width: 5px; height: 5px; border-radius: 50%; background: var(--teal); opacity: 0.6; }
-        @media screen and (max-width: 900px) { .skills-grid { grid-template-columns: repeat(2, 1fr); } }
-        @media screen and (max-width: 560px) { .skills-grid { grid-template-columns: 1fr; } }
-
-        /* ======================================
-           Na mídia
-        ====================================== */
-        .media-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
-        .media-card {
-            background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius);
-            padding: 1.6rem; display: flex; flex-direction: column; gap: 0.8rem;
-            transition: border-color 240ms var(--ease-out), transform 240ms var(--ease-out);
-        }
-        @media (hover: hover) and (pointer: fine) {
-            .media-card:hover { border-color: var(--line); transform: translateY(-3px); }
-        }
-        .media-card[hidden] { display: none; }
-        .media-lead { color: var(--muted); font-size: 0.95rem; margin-top: 0.8rem; }
-        .media-badge { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); }
-        .media-card h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; color: var(--text); }
-        .media-card p { color: var(--muted); font-size: 0.9rem; }
-        .media-video { width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid var(--line-soft); background: #000; }
-        .media-thumb { display: block; border-radius: 10px; border: 1px solid var(--line-soft); overflow: hidden; }
-        .media-thumb img { display: block; width: 100%; height: auto; transition: transform 400ms var(--ease-out); }
-        @media (hover: hover) and (pointer: fine) {
-            .media-thumb:hover img { transform: scale(1.03); }
-        }
-        .media-link { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--teal); font-size: 0.9rem; font-weight: 500; text-decoration: none; margin-top: auto; }
-        .media-link:hover { text-decoration: underline; }
-        .media-link svg { width: 15px; height: 15px; }
-        @media screen and (max-width: 700px) { .media-grid { grid-template-columns: 1fr; } }
-
-        /* ======================================
-           Contato
-        ====================================== */
-        .contact-section { text-align: center; }
-        .contact-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2.5rem; }
-        .contact-card {
-            display: flex; flex-direction: column; align-items: center; gap: 0.75rem;
-            width: 150px; padding: 1.6rem 1rem; text-decoration: none;
-            background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius);
-            color: var(--text-dim); transition: transform 200ms var(--ease-out), border-color 200ms var(--ease-out), color 200ms var(--ease-out);
-        }
-        @media (hover: hover) and (pointer: fine) {
-            .contact-card:hover { border-color: var(--teal); color: var(--teal); transform: translateY(-4px); }
-        }
-        .contact-card:active { transform: scale(0.97); }
-        .contact-icon { color: var(--teal); line-height: 0; }
-        .contact-icon svg { width: 26px; height: 26px; }
-        .contact-icon svg, .skill-card .ico svg, .cred > svg { transition: transform 650ms var(--ease-in-out); }
-        @media (hover: hover) and (pointer: fine) {
-            .contact-card:hover .contact-icon svg,
-            .skill-card:hover .ico svg,
-            .cred:hover > svg { transform: rotate(360deg); }
-        }
-        .contact-card-wa .contact-icon { color: rgba(37, 211, 102, 0.55); } /* verde WhatsApp translúcido, discreto */
-        .contact-card-wa:hover { border-color: rgba(37, 211, 102, 0.45); color: var(--text); }
-        .contact-card-wa:hover .contact-icon { color: rgba(37, 211, 102, 0.9); }
-        .contact-card-li .contact-icon { color: rgba(10, 102, 194, 0.65); } /* azul LinkedIn */
-        .contact-card-li:hover { border-color: rgba(10, 102, 194, 0.5); color: var(--text); }
-        .contact-card-li:hover .contact-icon { color: rgba(10, 102, 194, 1); }
-        .contact-card-mail .contact-icon { color: rgba(234, 67, 53, 0.6); } /* vermelho Gmail */
-        .contact-card-mail:hover { border-color: rgba(234, 67, 53, 0.45); color: var(--text); }
-        .contact-card-mail:hover .contact-icon { color: rgba(234, 67, 53, 0.9); }
-        /* giro por toque: touchscreen não tem hover, o JS aplica .spin-once no tap */
-        @keyframes icon-spin { to { transform: rotate(360deg); } }
-        .spin-once { animation: icon-spin 650ms var(--ease-in-out); }
-        .contact-label { font-size: 0.9rem; font-weight: 500; }
-        .contact-section .eyebrow { justify-content: center; }
-        .contact-section .section-title { text-align: center; }
-
-        /* Footer */
-        .footer { padding: 2.5rem 0; border-top: 1px solid var(--line-soft); text-align: center; }
-        .footer p { color: var(--muted); font-size: 0.85rem; font-family: var(--font-mono); letter-spacing: 0.03em; }
-
-        /* ======================================
-           Reveal on scroll + load stagger
-        ====================================== */
-        .reveal { opacity: 0; transform: translateY(18px); transition: opacity 600ms var(--ease-out), transform 600ms var(--ease-out); }
-        .reveal.visible { opacity: 1; transform: none; }
-
-        [data-stagger] { opacity: 0; transform: translateY(16px); animation: rise 700ms var(--ease-out) forwards; }
-        [data-stagger="1"] { animation-delay: 0.05s; }
-        [data-stagger="2"] { animation-delay: 0.15s; }
-        [data-stagger="3"] { animation-delay: 0.25s; }
-        [data-stagger="4"] { animation-delay: 0.38s; }
-        [data-stagger="5"] { animation-delay: 0.5s; }
-        @keyframes rise { to { opacity: 1; transform: none; } }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
-            .reveal { opacity: 1; transform: none; }
-            [data-stagger] { opacity: 1; transform: none; }
-        }
+:root {
+    color-scheme: light;
+    --paper: #f7f7f2;
+    --white: #fffffc;
+    --ink: #202422;
+    --muted: #525b56;
+    --line: #cdd1c8;
+    --accent: #af3919;
+    --bright: #f68e68;
+    --mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    --display: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+    --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+    --ease: cubic-bezier(0.23, 1, 0.32, 1);
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.6 var(--display); }
+button { color: inherit; font: inherit; cursor: pointer; }
+a { color: inherit; text-underline-offset: .23em; }
+a, button, summary { -webkit-tap-highlight-color: transparent; }
+button, .btn, .linked { transition: transform 160ms var(--ease); }
+button:active, .btn:active, .linked:active { transform: scale(.97); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.dark :focus-visible, .contact-section :focus-visible { outline-color: white; }
+img, video { max-width: 100%; display: block; }
+h1, h2, h3, p, blockquote, figure, ul, ol { margin: 0; }
+ul, ol { padding: 0; }
+[hidden] { display: none !important; }
+.wrap { width: min(81rem, 90%); margin-inline: auto; }
+.skip-link { position: fixed; top: .6rem; left: 1rem; padding: .7rem 1rem; background: var(--white); z-index: 10; transform: translateY(-180%); }
+.skip-link:focus { transform: none; }
+.mono { font: 500 .77rem/1.5 var(--mono); letter-spacing: .075em; text-transform: uppercase; }
+.site-header { border-bottom: 1px solid var(--line); background: var(--paper); position: relative; z-index: 3; }
+.header-row { display: flex; align-items: center; gap: clamp(1rem, 2.2vw, 2rem); min-height: 4.75rem; }
+.brand { display: inline-flex; align-items: center; gap: .7rem; font-size: 1.23rem; font-weight: 650; letter-spacing: -.055em; text-decoration: none; white-space: nowrap; margin-right: auto; min-height: 44px; }
+.brand-mark { display: grid; grid-template-columns: repeat(3,4px); gap: 3px; align-items: end; transform: skewY(-24deg); }
+.brand-mark i { background: var(--accent); height: 12px; }
+.brand-mark i:nth-child(2) { height: 20px; }
+.brand-mark i:nth-child(3) { height: 28px; }
+.nav-links, .languages { display: flex; align-items: center; }
+.nav-links { list-style: none; gap: clamp(.75rem, 1.7vw, 1.6rem); }
+.nav-links a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-size: .9rem; }
+.languages { border-left: 1px solid var(--line); padding-left: .6rem; }
+.languages button, .menu-toggle { background: transparent; border: 0; min-width: 44px; min-height: 44px; font: .85rem var(--mono); }
+.languages button[aria-pressed="true"] { text-decoration: underline 2px var(--accent); text-underline-offset: .4em; color: var(--accent); font-weight: bold; }
+.menu-toggle, html:not(.enhanced) .js-only { display: none; }
+.enhanced .js-only { display: inline-flex; }
+.hero { display: grid; align-items: center; min-height: calc(100svh - 4.75rem); padding-block: clamp(2.75rem, 6vh, 4rem); }
+.hero-grid { display: grid; grid-template-columns: minmax(0,1.12fr) minmax(0,1fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.hero-copy, .instrument, .metrics { animation: enter 520ms var(--ease) backwards; }
+.instrument { animation-delay: 45ms; }
+.metrics { animation-delay: 90ms; }
+@keyframes enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.location { display: flex; gap: .7rem; align-items: center; color: var(--muted); }
+.location::before { content: ""; width: 1.85rem; height: 2px; background: var(--accent); }
+h1 { font-size: clamp(3.6rem, 5.6vw, 5.45rem); line-height: .99; font-weight: 550; letter-spacing: -.071em; margin: 1.5rem 0 1.25rem; }
+h1 em { color: var(--accent); font-family: var(--serif); font-weight: normal; letter-spacing: -.065em; }
+.hero-sub { font-size: clamp(1.1rem, 1.55vw, 1.4rem); line-height: 1.36; letter-spacing: -.025em; max-width: 33rem; font-weight: 530; }
+.hero-lead { margin-top: .85rem; max-width: 28rem; color: var(--muted); line-height: 1.55; }
+.actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.6rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; min-height: 46px; padding: .6rem 1.1rem; border: 1px solid #8a9189; border-radius: 4px; background: transparent; font-size: .94rem; font-weight: 600; text-decoration: none; }
+.primary { border-color: var(--ink); background: var(--ink); color: var(--white); }
+.wave { display: inline-flex; height: 1.1rem; align-items: center; gap: 2px; color: var(--accent); }
+.wave i { width: 2px; height: 35%; background: currentColor; }
+.wave i:nth-child(2), .wave i:nth-child(4) { height: 72%; }
+.wave i:nth-child(3) { height: 100%; }
+[aria-pressed="true"] .wave i { display: none; }
+[aria-pressed="true"] .wave i:nth-child(-n+2) { display: block; height: 80%; width: 4px; }
+.instrument { min-width: 0; background: var(--ink); color: var(--white); }
+.stage { position: relative; }
+.hero-badge { position: absolute; bottom: 12px; left: 12px; padding: .2rem .5rem; background: var(--ink); color: var(--white); border-radius: 2px; }
+.stage img { width: 100%; aspect-ratio: 1.63; height: auto; object-fit: cover; object-position: 33% 45%; filter: saturate(.77); }
+.stage::before, .stage::after { content: ""; position: absolute; z-index: 1; width: 13px; height: 13px; opacity: .8; }
+.stage::before { border-top: 1px solid white; border-left: 1px solid white; top: 12px; left: 12px; }
+.stage::after { border-bottom: 1px solid white; border-right: 1px solid white; bottom: 12px; right: 12px; }
+.flow { padding: 1.1rem 1.35rem 1.2rem; background-color: #232825; background-image: linear-gradient(#ffffff07 1px, transparent 1px), linear-gradient(90deg,#ffffff07 1px,transparent 1px); background-size: 16px 16px; }
+.flow-title { color: #e1e5dc; font-size: .76rem; }
+.flow-steps { display: grid; grid-template-columns: repeat(4,1fr); list-style: none; margin-top: .8rem; font: .83rem/1.4 var(--mono); }
+.flow-steps li { position: relative; padding-top: 15px; }
+.flow-steps li::before { content: ""; position: absolute; left: 0; top: 2px; width: 6px; height: 6px; background: #232825; border: 1px solid #c9d0c7; z-index: 1; }
+.flow-steps li:last-child::before { background: var(--bright); border-color: var(--bright); }
+.flow-steps li:not(:last-child)::after { content: ""; position: absolute; top: 5px; left: 7px; right: 0; height: 1px; background: #7b857c; }
+.metrics { list-style: none; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); margin-top: clamp(2.6rem, 6.7vh, 5rem); padding-block: 1.35rem; border-block: 1px solid #a4aba1; }
+.metrics li { min-width: 0; padding-inline: 1.65rem .65rem; border-left: 1px solid var(--line); }
+.metrics li:first-child { border-left: 0; padding-left: 0; }
+.metrics .mono { display: block; color: var(--muted); }
+.metrics strong { display: block; margin: .25rem 0 .18rem; font: 500 clamp(1.8rem, 3.15vw, 3rem)/1.22 var(--mono); letter-spacing: -.095em; white-space: nowrap; }
+.metrics .unit { display: block; font-size: .9rem; color: var(--muted); }
+.section { padding-block: clamp(4.4rem,8vw,8rem); border-top: 1px solid var(--line); }
+.section-head { margin-bottom: clamp(2rem,4vw,3.5rem); }
+.section-head p { margin-top: .7rem; color: var(--muted); max-width: 42rem; }
+h2 { font: 500 clamp(2.65rem,4.8vw,4.7rem)/1.08 var(--display); letter-spacing: -.065em; overflow-wrap: break-word; }
+h3 { line-height: 1.25; letter-spacing: -.035em; }
+.about-section, .media-section { background: var(--white); }
+.about-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(2rem,8vw,8rem); align-items: start; }
+.about-text { max-width: 45rem; }
+.about-text p+p { margin-top: 1rem; }
+.about-text p:first-child { font: 1.55rem/1.4 var(--serif); letter-spacing: -.025em; }
+.methods { border-top: 2px solid var(--ink); padding-top: 1.1rem; }
+.methods h3 { color: var(--accent); }
+.methods ul, .skill-card ul { list-style: none; }
+.methods li { padding: .85rem 0; border-bottom: 1px solid var(--line); }
+.project-layout { display: grid; grid-template-columns: minmax(0,.55fr) minmax(0,1fr); gap: 6vw; }
+.project-layout .section-head h2 { max-width: 7.8em; }
+.timeline { border-top: 2px solid var(--ink); }
+.job { border-bottom: 1px solid var(--line); }
+.job summary { position: relative; cursor: pointer; padding: 1.3rem 2.8rem 1.3rem 0; list-style: none; }
+.job summary::-webkit-details-marker { display: none; }
+.job summary::after { position: absolute; right: .1rem; top: 1.55rem; content: "+"; display: grid; place-items: center; width: 1.65rem; height: 1.65rem; border: 1px solid var(--line); border-radius: 50%; font: 1.1rem var(--mono); }
+.job[open] summary::after { content: "−"; color: var(--accent); }
+.job h3 { font-size: clamp(1.25rem,2.1vw,1.85rem); font-weight: 550; }
+.period { display: block; margin-bottom: .35rem; color: var(--accent); }
+.job-body { padding: 0 2rem 1.7rem 1rem; margin: 0 0 1.25rem .15rem; border-left: 2px solid var(--line); }
+.job-body > *+* { margin-top: .75rem; }
+.tl-role { font-weight: 600; }
+.tl-bullets { padding-left: 1.15rem; }
+.tl-bullets li+li { margin-top: .5rem; }
+.tl-bullets li::marker { color: var(--accent); }
+.tl-links { display: flex; align-items: center; flex-wrap: wrap; gap: .15rem 1.1rem; }
+.tl-live { font: .8rem var(--mono); }
+.tl-link, .media-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-weight: 600; }
+.dark { background: var(--ink); color: var(--white); border-top: 0; }
+.quotes-layout { display: grid; grid-template-columns: 1fr 1.5fr; gap: 5vw; }
+.quotes-layout h2 { font-size: clamp(2.5rem,4.25vw,4rem); }
+.quote-nav { display: inline-flex; align-items: center; gap: .65rem; margin-top: 1.5rem; }
+.quote-nav button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #929a92; border-radius: 50%; color: white; background: transparent; }
+.chev { width: .65rem; height: .65rem; border: solid currentColor; border-width: 1.5px 1.5px 0 0; transform: rotate(45deg); }
+.prev .chev { transform: rotate(-135deg); }
+.count { padding-left: .4rem; color: #e1e4dc; }
+.quote { padding: 1.1rem 0 0; border-top: 1px solid #788078; }
+.quote+.quote { margin-top: 2rem; }
+.enhanced .quote+.quote { margin-top: 0; }
+.quote blockquote { font: clamp(1.5rem,2.3vw,2.3rem)/1.33 var(--serif); letter-spacing: -.025em; }
+.profile { display: flex; align-items: center; gap: .85rem; margin-top: 1.65rem; }
+.profile img { width: 44px; height: 44px; object-fit: cover; border-radius: 50%; }
+.profile strong, .profile small { display: block; }
+.profile small { color: #c3cac2; font-size: .85rem; }
+.media-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3rem 2.5rem; }
+.media-card { display: flex; flex-direction: column; align-items: flex-start; border-top: 1px solid var(--line); padding-top: 1rem; }
+.media-badge { color: var(--accent); }
+.media-card h3 { font-weight: 550; font-size: clamp(1.3rem,2vw,1.85rem); margin: .35rem 0 1rem; }
+.media-video, .media-thumb { width: 100%; aspect-ratio: 16/9; background: #242725; }
+.media-video { object-fit: contain; }
+.media-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.media-card p { color: var(--muted); margin-top: .85rem; max-width: 63ch; }
+.skills-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2.4rem 2rem; }
+.skill-card { border-top: 1px solid #949c91; padding-top: 1rem; }
+.skill-card h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: .85rem; }
+.skill-card li { margin: .4rem 0; padding-left: 1rem; color: var(--muted); position: relative; }
+.skill-card li::before { content: ""; position: absolute; left: 0; top: .7rem; width: 4px; height: 4px; background: var(--accent); }
+.contact-section { padding-block: clamp(2.5rem, 5vw, 4.5rem); background: var(--accent); color: var(--white); }
+.contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); }
+.contact-layout h2 { font: italic clamp(3.5rem,7vw,7rem)/1 var(--serif); letter-spacing: -.06em; }
+.contact-list a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 56px; border-top: 1px solid #e69c88; text-decoration: none; font-size: 1.2rem; }
+.contact-list a:last-child { border-bottom: 1px solid #e69c88; }
+.footer { padding-block: 1.35rem; color: var(--muted); font-size: .86rem; }
+@media (hover:hover) {
+    .nav-links a:hover, .contact-list a:hover, .brand:hover { text-decoration: underline; }
+    button:hover, .btn:hover, .linked:hover { transform: translateY(-2px); }
+    .job summary:hover { color: var(--accent); }
+    button:active, .btn:active, .linked:active { transform: scale(.97); }
+}
+@media (min-width: 75rem) {
+    .section:not(.contact-section) { min-height: 100svh; display: grid; align-content: center; padding-block: clamp(3rem,6vh,5rem); }
+    .section-head { margin-bottom: 2.5rem; }
+    .project-layout { grid-template-columns: minmax(0,.48fr) minmax(0,1fr); gap: 4vw; }
+    .job summary { padding-block: 1.2rem; }
+    .job h3 { display: grid; grid-template-columns: 11.2rem 1fr; align-items: baseline; font-size: 1.45rem; }
+    .job summary::after { top: 1.2rem; }
+    .job-body { margin-left: 0; padding-bottom: .6rem; }
+    .media-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2.2rem 1.8rem; }
+    .media-card h3 { min-height: 2.5em; font-size: 1.45rem; }
+    .media-card:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(14rem,.6fr) 1fr; grid-template-rows: auto auto auto auto; gap: .25rem 2rem; align-content: start; }
+    .media-card:last-child .media-thumb { grid-column: 1; grid-row: 1 / 5; max-height: 12rem; }
+    .media-card:last-child > :not(.media-thumb) { grid-column: 2; }
+    .media-card:last-child .media-badge { grid-row: 1; }
+    .media-card:last-child h3 { grid-row: 2; min-height: 0; margin: 0; }
+    .media-card:last-child p { grid-row: 3; margin-top: 0; }
+    .media-card:last-child .media-link { grid-row: 4; justify-self: start; }
+}
+@media (max-width: 64rem) {
+    .wrap { width: 92%; }
+    .hero-grid { gap: 2rem; }
+    .metrics li { padding-left: 1rem; }
+    .header-row { gap: .6rem; }
+    .nav-links { gap: .8rem; }
+    .skills-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 56rem) {
+    .header-row { flex-wrap: wrap; min-height: 4rem; }
+    .nav-main { width: 100%; order: 3; }
+    .nav-links { flex-wrap: wrap; gap: 0 1rem; padding-block: .4rem; }
+    .enhanced .nav-main { display: none; }
+    .enhanced .nav-main.open { display: block; }
+    .enhanced .menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
+    .hamburger { display: block; width: 1.2rem; height: .65rem; border-block: 1.5px solid currentColor; }
+    .menu-toggle[aria-expanded="true"] .hamburger { height: 0; border-bottom: 0; }
+    .hero { min-height: calc(100svh - 4rem); }
+    h1 { font-size: clamp(3rem,6.3vw,3.7rem); }
+    .project-layout, .quotes-layout { grid-template-columns: minmax(0,1fr); gap: 2rem; }
+    .project-layout .section-head { margin: 0; }
+    .project-layout .section-head h2 { max-width: none; }
+    .quotes-layout .section-head { margin: 0; }
+    .about-grid { gap: 2.2rem; }
+}
+@media (max-width: 43rem) {
+    .wrap { width: calc(100% - 2.5rem); }
+    .header-row { gap: .25rem; }
+    .brand { font-size: 1.05rem; gap: .5rem; }
+    .languages { padding-left: 0; border: 0; }
+    .enhanced .nav-main.open { position: absolute; inset: 100% 0 auto; background: var(--paper); min-height: calc(100svh - 4rem); padding: 1rem 1.25rem; border-top: 1px solid var(--line); }
+    .enhanced .nav-links { display: block; }
+    .enhanced .nav-links a { display: flex; min-height: 54px; border-bottom: 1px solid var(--line); font-size: 1.15rem; }
+    .hero { padding-block: 2.5rem; }
+    .hero-grid, .about-grid, .media-grid, .skills-grid, .contact-layout { grid-template-columns: minmax(0,1fr); }
+    h1 { font-size: clamp(2.95rem,11.4vw,4.5rem); margin: 1.1rem 0 1rem; }
+    .hero-sub { font-size: 1.13rem; }
+    .actions { display: grid; gap: .5rem; }
+    .metrics { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.1rem 0; padding-block: 1rem; margin-top: 1.75rem; }
+    .metrics li { padding: .3rem .55rem .3rem .8rem; }
+    .metrics li:nth-child(odd) { padding-left: 0; border-left: 0; }
+    .metrics strong { font-size: clamp(1.55rem,6.9vw,2.5rem); }
+    .metrics .unit { font-size: .87rem; line-height: 1.4; }
+    .flow { padding: .85rem; }
+    .flow-steps { font-size: .75rem; }
+    .about-grid, .skills-grid { gap: 1.6rem; }
+    .job-body { padding-right: 0; }
+    .quotes-layout h2 { font-size: clamp(1.92rem,9vw,2.65rem); }
+    .quote-nav { margin-top: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    button:hover, button:active, .btn:hover, .btn:active, .linked:hover, .linked:active { transform: none; }
+}
     </style>
 </head>
 <body>
-    <a class="skip-link" href="#hero" data-key="skip-link">Pular pro conteúdo</a>
-    <div class="main-container">
-        <!-- ===================== Header ===================== -->
-        <header id="header">
-            <div class="header-container">
-                <a href="#hero" class="logo">Francisco Pena<span class="dot">.</span></a>
-                <nav id="nav-main" class="nav-main" role="navigation" aria-label="Principal">
-                    <ul class="nav-links">
-                        <li><a href="#about-me" class="nav-link" data-key="nav-about">Sobre</a></li>
-                        <li><a href="#recommendations" class="nav-link" data-key="nav-recommendations">Recomendações</a></li>
-                        <li><a href="#projects" class="nav-link" data-key="nav-projects">Resultados</a></li>
-                        <li><a href="#media" class="nav-link" data-key="nav-media">Na mídia</a></li>
-                        <li><a href="#skills" class="nav-link" data-key="nav-skills">Habilidades</a></li>
-                        <li><a href="#contact" class="nav-link" data-key="nav-contact">Contato</a></li>
-                    </ul>
-                    <div class="language-selector">
-                        <button class="language-btn active" data-lang="pt" aria-label="Português" aria-pressed="true">
-                            <img src="images/ic-flag-portuguese.svg" alt="Português">
-                        </button>
-                        <button class="language-btn" data-lang="en" aria-label="English" aria-pressed="false">
-                            <img src="images/ic-flag-english.svg" alt="English">
-                        </button>
-                    </div>
-                </nav>
-                <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-main">
-                    <span></span><span></span><span></span>
-                </button>
+    <a class="skip-link" data-key="skip-link" href="#main">Pular para o conteúdo</a>
+    <header class="site-header" id="header">
+        <div class="wrap header-row">
+            <a class="brand" href="#hero"><span aria-hidden="true" class="brand-mark"><i></i><i></i><i></i></span>Francisco Pena</a>
+            <nav aria-label="Navegação principal" class="nav-main" data-label="nav-label" id="nav-main">
+                <ul class="nav-links">
+                    <li>
+                        <a class="nav-link" data-key="nav-about" href="#about-me">Sobre</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" data-key="nav-projects" href="#projects">Resultados</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" data-key="nav-recommendations" href="#recommendations">Recomendações</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" data-key="nav-media" href="#media">Na mídia</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" data-key="nav-skills" href="#skills">Habilidades</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" data-key="nav-contact" href="#contact">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="languages js-only">
+                <button aria-label="Português" aria-pressed="true" data-lang="pt" lang="pt-BR" type="button">PT</button>
+                <button aria-label="English" aria-pressed="false" data-lang="en" lang="en" type="button">EN</button>
             </div>
-        </header>
-
-        <!-- ===================== Hero ===================== -->
-        <section id="hero" class="hero">
-            <div class="hero-bg" aria-hidden="true">
-                <video autoplay muted loop playsinline poster="images/hero-bg.webp" src="images/hero-bg.mp4" tabindex="-1"></video>
-            </div>
-            <div class="container">
+            <button aria-controls="nav-main" aria-expanded="false" aria-label="Abrir menu" class="menu-toggle" id="menu-toggle" type="button"><span aria-hidden="true" class="hamburger"></span></button>
+        </div>
+    </header>
+    <main id="main" tabindex="-1">
+        <section class="hero" id="hero" tabindex="-1">
+            <div class="wrap">
                 <div class="hero-grid">
-                    <div class="hero-content">
-                        <h1 class="hero-title" data-stagger="1">
-                            <span data-key="welcome-text">IA e Lean aplicados pra escalar eficiência em operações reais.</span>
-                        </h1>
-                        <div class="hero-actions" data-stagger="2">
-                            <a href="#projects" class="btn btn-primary"><span data-key="cta-projects">Ver resultados</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
-                            <button class="voice-btn" id="voice-btn" aria-label="Ouvir apresentação na minha voz" aria-pressed="false">
-                                <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-                                <span id="voice-label" data-key="voice-play">OUÇA NA MINHA VOZ</span>
-                            </button>
-                            <audio id="hero-audio" src="assets/hero-vo.mp3" preload="none"></audio>
+                    <div class="hero-copy">
+                        <p class="mono location" data-key="hero-kicker">Francisco Bahia Pena · São Paulo e Belo Horizonte</p>
+                        <h1 data-key="welcome-text">Consultor de Processos e <em>Projetos</em></h1>
+                        <p class="hero-sub" data-key="hero-sub">Transformação Digital, Automação e IA Aplicada · Lean Six Sigma Black Belt</p>
+                        <p class="hero-lead" data-key="hero-lead">O que fica depois do projeto é o número. Setup de leitos 20% mais rápido, cerca de R$ 5 milhões por ano de economia e satisfação de 3,4 para 4,1.</p>
+                        <div class="actions">
+                            <a class="btn primary" href="#projects"><span data-key="cta-projects">Ver resultados</span></a>
+                            <button aria-pressed="false" class="btn js-only" id="voice-btn" type="button"><span aria-hidden="true" class="wave"><i></i><i></i><i></i><i></i><i></i></span><span data-key="voice-play" id="voice-label">Ouça na minha voz</span></button>
+                            <audio id="hero-audio" preload="none" src="assets/hero-vo.mp3"></audio>
                         </div>
                     </div>
-                    <div class="hero-portrait" data-stagger="2">
-                        <div class="halo" aria-hidden="true"></div>
-                        <div class="frame">
-                            <img src="assets/palco-original.jpg" alt="Francisco Bahia Pena palestrando" loading="eager">
-                            <span class="tag" data-key="hero-badge">Melhoria Contínua e IA Aplicada · Black Belt · Soluções Digitais</span>
+                    <div class="instrument">
+                        <div class="stage">
+                            <img alt="Francisco Bahia Pena palestrando" data-alt="stage-alt" fetchpriority="high" height="714" src="assets/palco-original.jpg" width="1280"/>
+                            <span class="mono hero-badge" data-key="hero-badge">Lean Six Sigma Black Belt</span>
+                        </div>
+                        <div class="flow">
+                            <p class="mono flow-title" data-key="flow-title">IA generativa na gestão Lean hospitalar</p>
+                            <ol class="flow-steps"><li data-key="flow-board">Quadro</li><li data-key="flow-extract">Extração</li><li data-key="flow-validate">Validação</li><li data-key="flow-panel">Painel</li></ol>
                         </div>
                     </div>
                 </div>
+                <ul class="metrics">
+                    <li>
+                        <span class="mono">PROADI-SUS</span>
+                        <strong data-key="m1-v">20%</strong>
+                        <span class="unit" data-key="m1-l">menos tempo no setup de leitos</span>
+                    </li>
+                    <li>
+                        <span class="mono" data-key="m2-context">Saúde</span>
+                        <strong data-key="m2-v">≈ R$ 5 mi</strong>
+                        <span class="unit" data-key="m2-l">de economia por ano na Dasa</span>
+                    </li>
+                    <li>
+                        <span class="mono" data-key="m3-context">Serviços</span>
+                        <strong data-key="m3-v">3,4 → 4,1</strong>
+                        <span class="unit" data-key="m3-l">satisfação no Apex Group</span>
+                    </li>
+                    <li>
+                        <span class="mono" data-key="m4-context">Tecnologia</span>
+                        <strong data-key="m4-v">−50%</strong>
+                        <span class="unit" data-key="m4-l">rejeição de custos na Meta</span>
+                    </li>
+                </ul>
             </div>
         </section>
-
-        <!-- ===================== Sobre ===================== -->
-        <section id="about-me" class="about-section">
-            <div class="container">
+        <section class="section about-section" id="about-me" tabindex="-1">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 data-key="about-me-header">Sobre mim</h2>
+                </div>
                 <div class="about-grid">
-                    <div class="about-text reveal">
-                        <h2 class="section-title" data-key="about-me-header">Sobre mim</h2>
-                        <p data-key="about-me-text1">Atuo há mais de 10 anos em eficiência operacional, unindo <strong>Lean Six Sigma, Ciência de Dados, IA e soluções digitais</strong> pra gerar resultado mensurável em saúde, indústria, tecnologia e serviços.</p>
-                        <p data-key="about-me-text2">Passei por Usiminas, Mercer, 3 Corações e Dasa, onde liderei a governança de produtos digitais com KPIs e OKRs em <strong>57 squads</strong>. Fui <strong>Product Manager na consultoria Meta</strong> e hoje sou consultor de processos e IA na saúde pública pelo PROADI-SUS, levando Lean pras emergências do SUS.</p>
-                        <p data-key="about-me-text3"><strong>Formação:</strong> Pós em Analytics e IA (FIA), Ciência de Dados (Comunidade DS), Pós em Qualidade e Produtividade (USP) e Engenharia (UFOP).</p>
+                    <div class="about-text">
+                        <p data-key="about-me-text1">Consultor de processos e projetos. Uno transformação digital, automação e IA aplicada ao Lean Six Sigma Black Belt. A trajetória é forte em saúde, e o mesmo método já mediu resultado em serviços, indústria e tecnologia.</p>
+                        <p data-key="about-me-text2">Na Dasa, mais de 12 projetos de excelência operacional chegaram a cerca de <strong>R$ 5 milhões por ano</strong> de economia. No Apex Group, a satisfação foi de <strong>3,4 para 4,1</strong>. Na Meta, o produto da jornada do colaborador passou de <strong>900 usuários por dia</strong> e cortou pela metade as rejeições de custos indevidos.</p>
+                        <p data-key="about-me-text3">Desde setembro de 2026, na SABESP, o trabalho é a gestão do portfólio de projetos. No PROADI-SUS, pela Beneficência Portuguesa, o aplicativo de setup de leitos reduziu o tempo em <strong>20%</strong>.</p>
+                        <p data-key="about-me-text4">Formação: pós em Analytics e Inteligência Artificial (FIA), pós em Qualidade e Produtividade (USP, Fundação Vanzolini) e Engenharia Metalúrgica (UFOP). Ciência de Dados, na Comunidade DS, foi curso livre. Inglês avançado.</p>
                     </div>
-                    <div class="creds reveal">
-                        <div class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg><span data-key="cred1">Black Belt & Green Belt Lean Six Sigma</span></div>
-                        <div class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg><span data-key="cred2">PMP · Scrum (PSM) · Kanban (KMP) · OKR</span></div>
-                        <div class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><span data-key="cred3">Pós em Analytics & IA (FIA) + Data Science</span></div>
-                        <div class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg><span>Pós em Qualidade e Produtividade · USP</span></div>
-                        <div class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v4"/><path d="M14 14h-4"/><path d="M14 18h-4"/><path d="M14 8h-4"/><path d="M18 12h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2"/><path d="M18 22V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v18"/></svg><span data-key="cred4">Consultor Lean & IA · PROADI-SUS</span></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===================== Recomendações ===================== -->
-        <section id="recommendations" class="recommendations-section">
-            <div class="container">
-                <div class="section-head">
-                    <span class="eyebrow" data-key="rec-eyebrow">O que dizem</span>
-                    <h2 class="section-title" data-key="recommendations-header">Recomendações</h2>
-                </div>
-                <div class="recommendations-carousel">
-                    <button class="carousel-button prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-                    <div class="carousel-track">
-                        <article class="recommendation-card">
-                            <div class="recommender-profile">
-                                <div class="recommender-image"><img src="images/rec1.webp" alt="" onerror="this.style.visibility='hidden'" loading="lazy"></div>
-                                <div class="recommender-info"><p class="recommender-name">Liderança · Digital</p><p class="recommender-role">Transformação Digital</p></div>
-                            </div>
-                            <p class="recommendation-text" data-key="recommendation1-text">"Desde o início, Francisco se destacou pela visão estratégica e pela capacidade de alinhar as necessidades dos stakeholders. Um dos aspectos mais notáveis é a habilidade de identificar e solucionar problemas rapidamente. A proatividade e a dedicação dele foram fundamentais para superar os desafios."</p>
-                        </article>
-                        <article class="recommendation-card">
-                            <div class="recommender-profile">
-                                <div class="recommender-image"><img src="images/rec2.webp" alt="" onerror="this.style.visibility='hidden'" loading="lazy"></div>
-                                <div class="recommender-info"><p class="recommender-name">Apex Group</p><p class="recommender-role">Customer Success</p></div>
-                            </div>
-                            <p class="recommendation-text" data-key="recommendation2-text">"Chico é um profissional extremamente comprometido, focado e competente, que veste a camisa para ajudar as demais áreas na construção de fluxos e processos. Trabalhamos no Apex Group e juntos construímos a nova área de atendimento ao cliente, com métricas definidas e processos robustos."</p>
-                        </article>
-                        <article class="recommendation-card">
-                            <div class="recommender-profile">
-                                <div class="recommender-image"><img src="images/rec3.webp" alt="" onerror="this.style.visibility='hidden'" loading="lazy"></div>
-                                <div class="recommender-info"><p class="recommender-name">Colega de time</p><p class="recommender-role">Operações</p></div>
-                            </div>
-                            <p class="recommendation-text" data-key="recommendation3-text">"Chico é altamente capacitado, habilidoso e alto astral. Tem uma energia e garra de dar gosto, postura de dono, toma a frente para construir, inovar e aprender. É referência no que faz, conhecido por sua capacidade de organização, estrutura e planejamento."</p>
-                        </article>
-                        <article class="recommendation-card">
-                            <div class="recommender-profile">
-                                <div class="recommender-image"><img src="images/rec4.webp" alt="" onerror="this.style.visibility='hidden'" loading="lazy"></div>
-                                <div class="recommender-info"><p class="recommender-name">Gestão · Produtos</p><p class="recommender-role">Governança Digital</p></div>
-                            </div>
-                            <p class="recommendation-text" data-key="recommendation4-text">"O Chico é um excelente profissional: organizado, comprometido e empático. Vem se destacando cada vez mais na liderança da governança dos produtos digitais."</p>
-                        </article>
-                        <article class="recommendation-card">
-                            <div class="recommender-profile">
-                                <div class="recommender-image"><img src="images/rec5.webp" alt="" onerror="this.style.visibility='hidden'" loading="lazy"></div>
-                                <div class="recommender-info"><p class="recommender-name">Universidade</p><p class="recommender-role">UFOP</p></div>
-                            </div>
-                            <p class="recommendation-text" data-key="recommendation5-text">"Francisco foi um dos companheiros de estudo mais proativos e determinados que conheci na universidade. Sempre com foco nas metas e nunca faltando com os compromissos. Sem dúvida uma pessoa objetiva, flexível e de grande caráter."</p>
-                        </article>
-                        <article class="recommendation-card">
-                            <div class="recommender-profile">
-                                <div class="recommender-image"><img src="images/rec6.webp" alt="" onerror="this.style.visibility='hidden'" loading="lazy"></div>
-                                <div class="recommender-info"><p class="recommender-name">Mentor · Black Belt</p><p class="recommender-role">Seta Desenvolvimento</p></div>
-                            </div>
-                            <p class="recommendation-text" data-key="recommendation6-text">"Francisco é certificado Lean Six Sigma Black Belt pela Seta Desenvolvimento Gerencial e eu fui seu mentor. Passou por 160 horas de treinamento técnico com nota final acima de 70% e demonstrou a aplicação prática dos conceitos em projeto de melhoria com impacto comprovado em indicador de negócio."</p>
-                        </article>
-                    </div>
-                    <button class="carousel-button next" aria-label="Próximo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-                    <div class="carousel-indicators">
-                        <button class="indicator active" aria-label="Recomendação 1 de 6"></button>
-                        <button class="indicator" aria-label="Recomendação 2 de 6"></button>
-                        <button class="indicator" aria-label="Recomendação 3 de 6"></button>
-                        <button class="indicator" aria-label="Recomendação 4 de 6"></button>
-                        <button class="indicator" aria-label="Recomendação 5 de 6"></button>
-                        <button class="indicator" aria-label="Recomendação 6 de 6"></button>
+                    <div class="methods">
+                        <h3 class="mono" data-key="training">Formação e métodos</h3>
+                        <ul>
+                            <li data-key="cred1">Lean Six Sigma Black Belt · SETA</li>
+                            <li data-key="cred2">Gestão de projetos no padrão PMI/PMP, PMBOK</li>
+                            <li data-key="cred3">Professional Scrum Master · Kanban KMP-I · OKR</li>
+                            <li data-key="cred4">Pós em Analytics e Inteligência Artificial · FIA</li>
+                            <li data-key="cred5">Pós em Qualidade e Produtividade · USP</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
-
-        <!-- ===================== Resultados na prática (timeline) ===================== -->
-        <section id="projects" class="projects-section">
-            <div class="container">
+        <section class="section projects-section" id="projects" tabindex="-1">
+            <div class="wrap project-layout">
                 <div class="section-head">
-                    <span class="eyebrow" data-key="projects-eyebrow">Trajetória</span>
-                    <h2 class="section-title" data-key="projects-header">Resultados na prática</h2>
-                    <p data-key="projects-lead">Resultado real e medido, projeto a projeto.</p>
+                    <h2 data-key="projects-header">Projetos de transformação e resultados</h2>
+                    <p data-key="projects-lead">Selecione uma experiência para ver as entregas.</p>
                 </div>
-
                 <div class="timeline">
-                    <article class="tl-item reveal">
-                        <p class="tl-period" data-key="t1-period">2025 - hoje</p>
-                        <h3 class="tl-title" data-key="t1-title">BP · Beneficência Portuguesa</h3>
-                        <p class="tl-role" data-key="t1-role">Consultor</p>
-                        <p class="tl-context" data-key="t1-context">Consultor do Lean nas Emergências (PROADI-SUS, Ministério da Saúde): redução de superlotação e eficiência em hospitais públicos.</p>
-                        <ul class="tl-bullets">
-                            <li data-key="t1-b1">Aplicativo de gestão de permanência e setup de leitos, desenvolvido com apoio de IA: <strong>redução de 20% no tempo de setup</strong></li>
-                            <li data-key="t1-b2">Machine Learning pra predição de permanência prolongada (modelo calibrado, AUC 0.688)</li>
-                            <li data-key="t1-b3">Dashboards de indicadores assistenciais e operacionais em tempo real</li>
-                            <li data-key="t1-b4">Gestão visual no SUS: Kaizen A3, Kamishibai e Protocolo de Capacidade Plena</li>
-                        </ul>
-                        <div class="tl-links">
-                            <span class="tl-live" data-key="tl-live">No ar</span>
-                            <a class="tl-link" href="https://hmsa-leitos.vercel.app" target="_blank" rel="noopener noreferrer" data-key="tl-chip-leitos">Gestão de leitos</a>
-                            <a class="tl-link" href="https://bed-blossom.vercel.app" target="_blank" rel="noopener noreferrer" data-key="tl-chip-calc">Calculadora de leitos</a>
-                            <a class="tl-link" href="https://gestao-lean-ia-hospitais.vercel.app" target="_blank" rel="noopener noreferrer" data-key="tl-chip-cockpit">Cockpit de hospitais</a>
+                    <details class="job" open="">
+                        <summary>
+                            <h3>
+                                <span class="period mono" data-key="t0-period">set/2026 – atual</span>
+                                <span data-key="t0-title">SABESP</span>
+                            </h3>
+                        </summary>
+                        <div class="job-body">
+                            <span class="mono period" data-key="t0-now">Atual</span>
+                            <p class="tl-role" data-key="t0-role">Consultor especialista de Projetos, Processos e Análise de Dados e Indicadores</p>
+                            <p class="tl-context" data-key="t0-context">Consultoria (PJ) em projetos, processos, dados e indicadores.</p>
+                            <ul class="tl-bullets">
+                                <li data-key="t0-b1">Aplicativo em Power Apps para a gestão do portfólio de projetos, sobre listas do SharePoint, em uso.</li>
+                                <li data-key="t0-b2">Calculadora de capacidade do time.</li>
+                                <li data-key="t0-b3">Estrutura no Power Automate para visibilidade e estatísticas, com o histórico de aprovações e replanejamentos.</li>
+                                <li data-key="t0-b4">Fluxo que envia, de tempos em tempos, o status dos projetos aos stakeholders.</li>
+                            </ul>
                         </div>
-                    </article>
-
-                    <article class="tl-item reveal">
-                        <p class="tl-period" data-key="t2-period">2024</p>
-                        <h3 class="tl-title" data-key="t2-title">Meta</h3>
-                        <p class="tl-role" data-key="t2-role">Product Manager</p>
-                        <p class="tl-context" data-key="t2-context">Plataforma digital da jornada do colaborador.</p>
-                        <ul class="tl-bullets">
-                            <li data-key="t2-b1">Squad de 8 pessoas; produto usado por toda a companhia: <strong>+900 usuários/dia</strong>, usabilidade 4,3/5</li>
-                            <li data-key="t2-b2"><strong>Redução de 50%</strong> nas rejeições de custos no fechamento contábil</li>
-                        </ul>
-                    </article>
-
-                    <article class="tl-item reveal">
-                        <p class="tl-period" data-key="t4-period">2023 - 2024</p>
-                        <h3 class="tl-title" data-key="t4-title">SETA</h3>
-                        <p class="tl-role" data-key="t4-role">Consultor de Processos, Performance e Customer Success</p>
-                        <ul class="tl-bullets">
-                            <li data-key="t4-b1">Diagnóstico e redesenho de processos em clientes multissetoriais: Banco Fibra, VR Benefícios, Puravida e MRS Logística</li>
-                            <li data-key="t4-b2">Resultados medidos em cada frente: <strong>redução de lead time, ganhos de acuracidade e custos evitados</strong>, com melhoria de satisfação</li>
-                            <li data-key="t4-b3">Mentoria das equipes internas dos clientes pra sustentar as melhorias depois da consultoria</li>
-                        </ul>
-                    </article>
-
-                    <article class="tl-item reveal">
-                        <p class="tl-period" data-key="t5-period">2021 - 2023</p>
-                        <h3 class="tl-title" data-key="t5-title">Apex Group</h3>
-                        <p class="tl-role" data-key="t5-role">Coordenador de Processos e Performance</p>
-                        <ul class="tl-bullets">
-                            <li data-key="t5-b1">Estruturei a área de Projetos &amp; Qualidade; mais de 50 iniciativas estratégicas</li>
-                            <li data-key="t5-b2">Satisfação de clientes de <strong>3,4 pra 4,1</strong>; carve-out da MAF DTVM que viabilizou a aquisição pelo Apex</li>
-                        </ul>
-                    </article>
-
-                    <article class="tl-item reveal">
-                        <p class="tl-period" data-key="t6-period">2017 - 2021</p>
-                        <h3 class="tl-title" data-key="t6-title">Dasa</h3>
-                        <p class="tl-role" data-key="t6-role">Especialista → Coordenador</p>
-                        <ul class="tl-bullets">
-                            <li data-key="t6-b1">Programa de Excelência Operacional (Lean + Ágil): 12+ projetos facilitados, <strong>~R$5M/ano em savings</strong></li>
-                            <li data-key="t6-b2">OKRs e KPIs de 30+ produtos digitais em 57 squads; CAPEX de R$80M/ano com <strong>~14% de otimização</strong></li>
-                        </ul>
-                    </article>
-
-                    <article class="tl-item reveal">
-                        <p class="tl-period" data-key="t7-period">2014 - 2017</p>
-                        <h3 class="tl-title" data-key="t7-title">Outras experiências</h3>
-                        <ul class="tl-bullets">
-                            <li data-key="t7-b1">3 Corações: modelo replicável de gestão comercial (processos, padronização e treinamento) pra força de vendas de <strong>5.000 pessoas</strong>, e Green Belt de redução de inadimplência com alvo de <strong>R$500 mil/ano</strong></li>
-                            <li data-key="t7-b2">Mercer: análises estatísticas pra relatórios de mercado em consultoria de capital humano</li>
-                            <li data-key="t7-b3">Usiminas: início em qualidade, otimizando as rotinas do laboratório de ensaios mecânicos</li>
-                        </ul>
-                    </article>
+                    </details>
+                    <details class="job">
+                        <summary>
+                            <h3>
+                                <span class="period mono" data-key="t1-period">jan/2025 – atual</span>
+                                <span data-key="t1-title">BP · Beneficência Portuguesa</span>
+                            </h3>
+                        </summary>
+                        <div class="job-body">
+                            <p class="tl-role" data-key="t1-role">Consultor de Processos Lean e IA</p>
+                            <p class="tl-context" data-key="t1-context">PROADI-SUS “Lean nas Emergências”, em hospitais públicos. Projetos de transformação com resultado medido.</p>
+                            <ul class="tl-bullets">
+                                <li data-key="t1-b1">Aplicativo de permanência e setup de leitos (React, TypeScript e Supabase): <strong>redução de 20% no tempo de setup</strong> frente à linha de base.</li>
+                                <li data-key="t1-b2">Sistema de gestão Lean em 4 hospitais públicos (indicadores, boarding, NEDOCS e Kaizens). O dado sai da foto do quadro, passa por extração e validação com IA generativa e chega ao painel.</li>
+                                <li data-key="t1-b3">Modelo de machine learning para permanência hospitalar prolongada, calibrado, <strong>AUC 0,688</strong>.</li>
+                                <li data-key="t1-b4">Gestão visual no SUS: Kaizen A3, Kamishibai e Protocolo de Capacidade Plena, com governança de dados sob a LGPD.</li>
+                            </ul>
+                            <div class="tl-links">
+                                <span class="tl-live" data-key="tl-live">No ar</span>
+                                <a class="tl-link" data-key="tl-chip-leitos" href="https://hmsa-leitos.vercel.app" rel="noopener noreferrer" target="_blank">Gestão de leitos</a>
+                                <a class="tl-link" data-key="tl-chip-calc" href="https://bed-blossom.vercel.app" rel="noopener noreferrer" target="_blank">Calculadora de leitos</a>
+                                <a class="tl-link" data-key="tl-chip-cockpit" href="https://gestao-lean-ia-hospitais.vercel.app" rel="noopener noreferrer" target="_blank">Cockpit de hospitais</a>
+                            </div>
+                        </div>
+                    </details>
+                    <details class="job">
+                        <summary>
+                            <h3>
+                                <span class="period mono" data-key="t2-period">jan/2024 – jul/2024</span>
+                                <span data-key="t2-title">Meta</span>
+                            </h3>
+                        </summary>
+                        <div class="job-body">
+                            <p class="tl-role" data-key="t2-role">Product Manager</p>
+                            <p class="tl-context" data-key="t2-context">Plataforma da jornada do colaborador.</p>
+                            <ul class="tl-bullets">
+                                <li data-key="t2-b1">Squad de 8 pessoas. Produto de apontamento de horas: <strong>mais de 900 usuários por dia</strong>, usabilidade 4,3/5.</li>
+                                <li data-key="t2-b2"><strong>Redução de 50%</strong> das rejeições de custos indevidos no fechamento contábil, no segundo trimestre de 2024.</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="job">
+                        <summary>
+                            <h3>
+                                <span class="period mono" data-key="t4-period">fev/2023 – jan/2024</span>
+                                <span data-key="t4-title">SETA Desenvolvimento Gerencial</span>
+                            </h3>
+                        </summary>
+                        <div class="job-body">
+                            <p class="tl-role" data-key="t4-role">Consultor de Processos e Performance</p>
+                            <ul class="tl-bullets">
+                                <li data-key="t4-b1">Projetos de transformação em Banco Fibra, VR Benefícios, Puravida e MRS Logística: diagnóstico, mapeamento e implantação de melhorias.</li>
+                                <li data-key="t4-b2">O resultado apareceu em lead time, acurácia, savings, custos evitados e receita incremental.</li>
+                                <li data-key="t4-b3">Mentoria das equipes dos clientes para a melhoria continuar depois da consultoria.</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="job">
+                        <summary>
+                            <h3>
+                                <span class="period mono" data-key="t5-period">fev/2021 – jan/2023</span>
+                                <span data-key="t5-title">Apex Group</span>
+                            </h3>
+                        </summary>
+                        <div class="job-body">
+                            <p class="tl-role" data-key="t5-role">Coordenador de Processos e Performance</p>
+                            <ul class="tl-bullets">
+                                <li data-key="t5-b1">Estruturei a área de Projetos e Qualidade e liderei o time, com direcionamento, acompanhamento das entregas e desenvolvimento das pessoas. Mais de 50 iniciativas.</li>
+                                <li data-key="t5-b2">Satisfação de <strong>3,4 para 4,1</strong> (escala de 1 a 5) no segundo ano.</li>
+                                <li data-key="t5-b3">Um dos responsáveis pelo carve-out da MAF DTVM em relação ao Banco Modal, no contexto da aquisição pelo Apex.</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="job">
+                        <summary>
+                            <h3>
+                                <span class="period mono" data-key="t6-period">nov/2017 – jan/2021</span>
+                                <span data-key="t6-title">Dasa</span>
+                            </h3>
+                        </summary>
+                        <div class="job-body">
+                            <p class="tl-role" data-key="t6-role">Especialista de Processos e Projetos, depois Coordenador de Processos e Performance - Digital</p>
+                            <ul class="tl-bullets">
+                                <li data-key="t6-b1">Programa de excelência operacional (Lean Six Sigma e ágil): facilitação e mentoria de mais de 12 projetos, <strong>saving aproximado de R$ 5 milhões/ano</strong>. O projeto Black Belt de custo variável teve ganho estimado de R$ 1 milhão/ano, que pode já estar dentro desse total.</li>
+                                <li data-key="t6-b2">OKRs, KPIs e ritos para mais de 30 produtos digitais, em 57 squads. Suporte ao CAPEX de Digital/TI, acima de R$ 80 milhões/ano, com contribuição para uma otimização de custos em torno de 14%.</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="job">
+                        <summary>
+                            <h3>
+                                <span class="period mono" data-key="t7-period">2014 – 2017</span>
+                                <span data-key="t7-title">Outras experiências</span>
+                            </h3>
+                        </summary>
+                        <div class="job-body">
+                            <ul class="tl-bullets">
+                                <li data-key="t7-b1">3 Corações: modelo replicável de operação e gestão comercial, com padronização e treinamentos voltados a uma força de vendas de <strong>5.000 pessoas</strong>. Projeto de inadimplência comercial com meta de <strong>R$ 500 mil/ano</strong> (alvo, não economia realizada).</li>
+                                <li data-key="t7-b2">Mercer (temporário): análises estatísticas, processamento de dados e relatórios de mercado.</li>
+                                <li data-key="t7-b3">Usiminas: estágio em qualidade, nas rotinas do laboratório de ensaios mecânicos, durante a graduação.</li>
+                            </ul>
+                        </div>
+                    </details>
                 </div>
             </div>
         </section>
-
-        <!-- ===================== Na mídia ===================== -->
-        <section id="media" class="media-section">
-            <div class="container">
+        <section class="section dark" id="recommendations" tabindex="-1">
+            <div class="wrap quotes-layout">
                 <div class="section-head">
-                    <span class="eyebrow" data-key="media-eyebrow">Falas e imprensa</span>
-                    <h2 class="section-title" data-key="media-header">Na mídia</h2>
-                    <p class="media-lead" data-key="media-lead">Melhoria contínua e experiência do cliente, da saúde ao mercado financeiro.</p>
+                    <h2 data-key="recommendations-header">Recomendações</h2>
+                    <div class="quote-nav js-only">
+                        <button aria-controls="quotes" aria-label="Recomendação anterior" class="prev" data-label="prev" id="quote-prev" type="button"><span aria-hidden="true" class="chev"></span></button>
+                        <button aria-controls="quotes" aria-label="Próxima recomendação" data-label="next" id="quote-next" type="button"><span aria-hidden="true" class="chev"></span></button>
+                        <span class="mono count" id="quote-count"></span>
+                    </div>
+                </div>
+                <div aria-atomic="true" aria-live="polite" id="quotes">
+                    <figure class="quote">
+                        <blockquote><p data-key="recommendation1-text">"Desde o início, Francisco se destacou pela visão estratégica e pela capacidade de alinhar as necessidades dos stakeholders. Um dos aspectos mais notáveis é a habilidade de identificar e solucionar problemas rapidamente. A proatividade e a dedicação dele foram fundamentais para superar os desafios."</p></blockquote>
+                        <figcaption class="profile">
+                            <img alt="" height="44" loading="lazy" src="images/rec1.webp" width="44"/>
+                            <span>
+                                <strong data-key="quote-name-1">Liderança · Digital</strong>
+                                <small data-key="quote-role-1">Transformação Digital</small>
+                            </span>
+                        </figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote><p data-key="recommendation2-text">"Chico é um profissional extremamente comprometido, focado e competente, que veste a camisa para ajudar as demais áreas na construção de fluxos e processos. Trabalhamos no Apex Group e juntos construímos a nova área de atendimento ao cliente, com métricas definidas e processos robustos."</p></blockquote>
+                        <figcaption class="profile">
+                            <img alt="" height="44" loading="lazy" src="images/rec2.webp" width="44"/>
+                            <span>
+                                <strong>Apex Group</strong>
+                                <small data-key="quote-role-2">Customer Success</small>
+                            </span>
+                        </figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote><p data-key="recommendation3-text">"Chico é altamente capacitado, habilidoso e alto astral. Tem uma energia e garra de dar gosto, postura de dono, toma a frente para construir, inovar e aprender. É referência no que faz, conhecido por sua capacidade de organização, estrutura e planejamento."</p></blockquote>
+                        <figcaption class="profile">
+                            <img alt="" height="44" loading="lazy" src="images/rec3.webp" width="44"/>
+                            <span>
+                                <strong data-key="quote-name-3">Colega de time</strong>
+                                <small data-key="quote-role-3">Operações</small>
+                            </span>
+                        </figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote><p data-key="recommendation4-text">"O Chico é um excelente profissional: organizado, comprometido e empático. Vem se destacando cada vez mais na liderança da governança dos produtos digitais."</p></blockquote>
+                        <figcaption class="profile">
+                            <img alt="" height="44" loading="lazy" src="images/rec4.webp" width="44"/>
+                            <span>
+                                <strong data-key="quote-name-4">Gestão · Produtos</strong>
+                                <small data-key="quote-role-4">Governança Digital</small>
+                            </span>
+                        </figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote><p data-key="recommendation5-text">"Francisco foi um dos companheiros de estudo mais proativos e determinados que conheci na universidade. Sempre com foco nas metas e nunca faltando com os compromissos. Sem dúvida uma pessoa objetiva, flexível e de grande caráter."</p></blockquote>
+                        <figcaption class="profile">
+                            <img alt="" height="44" loading="lazy" src="images/rec5.webp" width="44"/>
+                            <span>
+                                <strong data-key="quote-name-5">Universidade</strong>
+                                <small data-key="quote-role-5">UFOP</small>
+                            </span>
+                        </figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote><p data-key="recommendation6-text">"Francisco é certificado Lean Six Sigma Black Belt pela Seta Desenvolvimento Gerencial e eu fui seu mentor. Passou por 160 horas de treinamento técnico com nota final acima de 70% e demonstrou a aplicação prática dos conceitos em projeto de melhoria com impacto comprovado em indicador de negócio."</p></blockquote>
+                        <figcaption class="profile">
+                            <img alt="" height="44" loading="lazy" src="images/rec6.webp" width="44"/>
+                            <span>
+                                <strong data-key="quote-name-6">Mentor · Black Belt</strong>
+                                <small data-key="quote-role-6">Seta Desenvolvimento</small>
+                            </span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section class="section media-section" id="media" tabindex="-1">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 data-key="media-header">Na mídia</h2>
+                    <p data-key="media-lead">Melhoria contínua e experiência do cliente, da saúde ao mercado financeiro.</p>
                 </div>
                 <div class="media-grid">
-                    <article class="media-card reveal" id="media-ms-card">
-                        <span class="media-badge" data-key="media-ms-badge">Ministério da Saúde</span>
-                        <h3 data-key="media-ms-title">Os 8 desperdícios do Lean</h3>
-                        <video class="media-video" controls preload="none" poster="assets/midia/ministerio-desperdicios-poster.jpg" src="assets/midia/ministerio-desperdicios.mp4"></video>
+                    <article class="media-card" id="media-ms-card">
+                        <span class="mono media-badge" data-key="media-ms-badge">Ministério da Saúde</span>
+                        <h3 data-key="media-ms-title" id="media-ms-title">Os 8 desperdícios do Lean</h3>
+                        <video aria-labelledby="media-ms-title" class="media-video" controls="" playsinline="" poster="assets/midia/ministerio-desperdicios-poster.jpg" preload="none" src="assets/midia/ministerio-desperdicios.mp4"></video>
                         <p data-key="media-ms-desc">Recorte da fala no Ministério da Saúde sobre dar nome aos desperdícios para conseguir enxergar e medir. Os exemplos vêm do hospital; os 8 tipos aparecem em qualquer operação de serviço.</p>
                     </article>
-                    <article class="media-card reveal">
-                        <span class="media-badge" data-key="media-hsa-badge">Podcast · Hospital Santo Antônio</span>
-                        <h3 data-key="media-hsa-title">Melhoria contínua na rotina da operação</h3>
-                        <video class="media-video" controls preload="none" poster="assets/midia/podcast-hsa-poster.jpg" src="assets/midia/podcast-hsa.mp4"></video>
+                    <article class="media-card">
+                        <span class="mono media-badge" data-key="media-hsa-badge">Podcast · Hospital Santo Antônio</span>
+                        <h3 data-key="media-hsa-title" id="media-hsa-title">Melhoria contínua na rotina da operação</h3>
+                        <video aria-labelledby="media-hsa-title" class="media-video" controls="" playsinline="" poster="assets/midia/podcast-hsa-poster.jpg" preload="none" src="assets/midia/podcast-hsa.mp4"></video>
                         <p data-key="media-hsa-desc">Recorte da conversa no podcast do hospital sobre sustentar a melhoria no dia a dia, do gemba à liderança pelo exemplo.</p>
                     </article>
-                    <article class="media-card reveal">
-                        <span class="media-badge" data-key="media-careon-badge">Careon Academy</span>
-                        <h3 data-key="media-careon-title">NPS e CSAT: indicadores de experiência do cliente</h3>
-                        <video class="media-video" controls preload="none" poster="assets/midia/careon-nps-csat-poster.jpg" src="assets/midia/careon-nps-csat.mp4"></video>
+                    <article class="media-card">
+                        <span class="mono media-badge" data-key="media-careon-badge">Careon Academy</span>
+                        <h3 data-key="media-careon-title" id="media-careon-title">NPS e CSAT: indicadores de experiência do cliente</h3>
+                        <video aria-labelledby="media-careon-title" class="media-video" controls="" playsinline="" poster="assets/midia/careon-nps-csat-poster.jpg" preload="none" src="assets/midia/careon-nps-csat.mp4"></video>
                         <p data-key="media-careon-desc">Trecho da aula de KPIs do curso Experiência do Paciente. NPS e CSAT nasceram para medir jornada, e servem tanto para o cliente quanto para o colaborador, em qualquer segmento.</p>
                     </article>
-                    <article class="media-card reveal">
-                        <span class="media-badge" data-key="media-valor-badge">Valor Econômico</span>
-                        <h3 data-key="media-valor-title">Integração na fusão Apex Partners × MAF</h3>
-                        <a class="media-thumb" href="https://valor.globo.com/financas/noticia/2022/09/01/apex-fecha-compra-da-maf-do-grupo-modal.ghtml" target="_blank" rel="noopener noreferrer"><img src="assets/midia/valor-thumb.jpg" alt="Manchete do Valor Econômico: Apex fecha compra da MAF, do grupo Modal" loading="lazy"></a>
-                        <p data-key="media-valor-desc">Cobertura da fusão das duas gestoras, com atuação à frente dos projetos de integração. Melhoria de processos e gerenciamento de projetos complexos, também no mercado financeiro.</p>
-                        <a class="media-link" href="https://valor.globo.com/financas/noticia/2022/09/01/apex-fecha-compra-da-maf-do-grupo-modal.ghtml" target="_blank" rel="noopener noreferrer"><span data-key="media-valor-cta">Ler matéria no Valor</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+                    <article class="media-card">
+                        <span class="mono media-badge" data-key="media-valor-badge">Valor Econômico</span>
+                        <h3 data-key="media-valor-title">Apex fecha a compra da MAF</h3>
+                        <a class="media-thumb linked" href="https://valor.globo.com/financas/noticia/2022/09/01/apex-fecha-compra-da-maf-do-grupo-modal.ghtml" rel="noopener noreferrer" target="_blank"><img alt="Manchete do Valor Econômico sobre a compra da MAF, do grupo Modal, pelo Apex" data-alt="press-alt" loading="lazy" src="assets/midia/valor-thumb.jpg"/></a>
+                        <p data-key="media-valor-desc">A matéria cobre a compra da MAF, do grupo Modal, pelo Apex. Na operação, fui um dos responsáveis pelo carve-out da MAF DTVM.</p>
+                        <a class="media-link" href="https://valor.globo.com/financas/noticia/2022/09/01/apex-fecha-compra-da-maf-do-grupo-modal.ghtml" rel="noopener noreferrer" target="_blank"><span data-key="media-valor-cta">Ler matéria no Valor</span> </a>
                     </article>
                 </div>
             </div>
         </section>
-
-        <!-- ===================== Habilidades ===================== -->
-        <section id="skills" class="skills-section">
-            <div class="container">
+        <section class="section skills-section" id="skills" tabindex="-1">
+            <div class="wrap">
                 <div class="section-head">
-                    <span class="eyebrow" data-key="skills-eyebrow">Como trabalho</span>
-                    <h2 class="section-title" data-key="skills-header">Habilidades</h2>
+                    <h2 data-key="skills-header">Habilidades</h2>
                 </div>
                 <div class="skills-grid">
-                    <article class="skill-card reveal">
-                        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></div>
-                        <h3 data-key="skills-lean-header">Melhoria Contínua & Lean Six Sigma</h3>
+                    <article class="skill-card">
+                        <h3 data-key="skills-lean-header">Excelência operacional e melhoria contínua</h3>
                         <ul>
                             <li data-key="skills-lean-1">DMAIC, PDCA, A3</li>
-                            <li data-key="skills-lean-2">VSM, Takt/Lead/Cycle Time</li>
-                            <li data-key="skills-lean-3">Kaizen, FMEA, BPMN</li>
+                            <li data-key="skills-lean-2">VSM, tempo de ciclo e lead time</li>
+                            <li data-key="skills-lean-3">Kaizen e BPMN</li>
                         </ul>
                     </article>
-                    <article class="skill-card reveal">
-                        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg></div>
-                        <h3 data-key="skills-ai-header">IA aplicada & Ciência de Dados</h3>
+                    <article class="skill-card">
+                        <h3 data-key="skills-ai-header">IA aplicada e dados</h3>
                         <ul>
-                            <li data-key="skills-ai-1">Python, Machine Learning</li>
-                            <li data-key="skills-ai-2">LLMs, agentes e automação</li>
-                            <li data-key="skills-ai-3">Análise preditiva (ex.: AUC 0.688 em tempo de permanência)</li>
+                            <li data-key="skills-ai-1">Python e machine learning</li>
+                            <li data-key="skills-ai-2">IA generativa na extração e validação de dados</li>
+                            <li data-key="skills-ai-3">Análise preditiva (AUC 0,688 em permanência hospitalar)</li>
                         </ul>
                     </article>
-                    <article class="skill-card reveal">
-                        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></div>
-                        <h3 data-key="skills-dev-header">Produtos digitais & Low-code</h3>
+                    <article class="skill-card">
+                        <h3 data-key="skills-dev-header">Produtos digitais e low-code</h3>
                         <ul>
-                            <li data-key="skills-dev-1">React, TypeScript</li>
-                            <li data-key="skills-dev-2">Supabase, no-code</li>
-                            <li data-key="skills-dev-3">Deploy e automação</li>
+                            <li data-key="skills-dev-1">Power Apps, SharePoint e Power Automate</li>
+                            <li data-key="skills-dev-2">React, TypeScript e Supabase</li>
+                            <li data-key="skills-dev-3">JavaScript, HTML e Google Apps Script</li>
                         </ul>
                     </article>
-                    <article class="skill-card reveal">
-                        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></div>
-                        <h3 data-key="skills-data-header">Dados & Visualização</h3>
+                    <article class="skill-card">
+                        <h3 data-key="skills-data-header">Indicadores e dashboards</h3>
                         <ul>
-                            <li data-key="skills-data-1">SQL, ETL</li>
-                            <li data-key="skills-data-2">Power BI, dashboards</li>
-                            <li data-key="skills-data-3">Pandas, Streamlit</li>
+                            <li data-key="skills-data-1">Power BI e dashboards</li>
+                            <li data-key="skills-data-2">SQL e Excel</li>
+                            <li data-key="skills-data-3">Indicadores de operação, tática e diretoria</li>
                         </ul>
                     </article>
-                    <article class="skill-card reveal">
-                        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg></div>
-                        <h3 data-key="skills-pm-header">Gestão de Projetos</h3>
+                    <article class="skill-card">
+                        <h3 data-key="skills-pm-header">Gestão de projetos, portfólio e PMO</h3>
                         <ul>
-                            <li data-key="skills-pm-1">PMP</li>
-                            <li data-key="skills-pm-2">Scrum (PSM), Kanban (KMP)</li>
-                            <li data-key="skills-pm-3">OKR, indicadores e governança</li>
+                            <li data-key="skills-pm-1">Gestão de projetos no padrão PMI/PMP, PMBOK</li>
+                            <li data-key="skills-pm-2">Professional Scrum Master e Kanban KMP-I</li>
+                            <li data-key="skills-pm-3">OKR, priorização e governança</li>
                         </ul>
                     </article>
-                    <article class="skill-card reveal">
-                        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-                        <h3 data-key="skills-lead-header">Liderança & Impacto</h3>
+                    <article class="skill-card">
+                        <h3 data-key="skills-lead-header">Liderança e capacitação de equipes</h3>
                         <ul>
-                            <li data-key="skills-lead-1">Facilitação de projetos de melhoria</li>
-                            <li data-key="skills-lead-2">Governança de produtos em escala</li>
-                            <li data-key="skills-lead-3">Problema resolvido e medido no indicador</li>
+                            <li data-key="skills-lead-1">Liderança do time de Projetos e Qualidade</li>
+                            <li data-key="skills-lead-2">Mentoria para a melhoria continuar no cliente</li>
+                            <li data-key="skills-lead-3">Facilitação de projetos de melhoria</li>
                         </ul>
                     </article>
                 </div>
             </div>
         </section>
-
-        <!-- ===================== Contato ===================== -->
-        <section id="contact" class="contact-section">
-            <div class="container">
-                <span class="eyebrow" data-key="contact-eyebrow">Vamos conversar</span>
-                <h2 class="section-title" data-key="contact-header">Contato</h2>
-                <div class="contact-grid">
-                    <a href="assets/curriculo-francisco-bahia-pena.pdf" class="contact-card" target="_blank" rel="noopener noreferrer">
-                        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div>
-                        <span class="contact-label" data-key="cv">Currículo</span>
-                    </a>
-                    <a href="https://wa.me/5531998489396" class="contact-card contact-card-wa" target="_blank" rel="noopener noreferrer">
-                        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></div>
-                        <span class="contact-label">WhatsApp</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/franciscobahiapena/" class="contact-card contact-card-li" target="_blank" rel="noopener noreferrer">
-                        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></div>
-                        <span class="contact-label">LinkedIn</span>
-                    </a>
-                    <a href="mailto:bahiapenafrancisco@gmail.com" class="contact-card contact-card-mail">
-                        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
-                        <span class="contact-label">E-mail</span>
-                    </a>
+        <section class="section contact-section" id="contact" tabindex="-1">
+            <div class="wrap contact-layout">
+                <h2 data-key="contact-header">Contato</h2>
+                <div class="contact-list">
+                    <a class="linked" href="https://www.linkedin.com/in/franciscobahiapena/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+                    <a class="linked" href="mailto:bahiapenafrancisco@gmail.com"><span data-key="mail">E-mail</span></a>
                 </div>
             </div>
         </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap">
+            <p data-key="footer">© 2026 Francisco Bahia Pena · Consultor de Processos e Projetos</p>
+        </div>
+    </footer>
+<script>
+const translations = {
+    "pt": {
+        "nav-projects": "Resultados",
+        "nav-about": "Sobre",
+        "nav-recommendations": "Recomendações",
+        "nav-skills": "Habilidades",
+        "nav-contact": "Contato",
+        "nav-media": "Na mídia",
+        "doc-title": "Francisco Bahia Pena · Consultor de Processos e Projetos | IA Aplicada",
+        "doc-description": "Consultor de Processos e Projetos. Transformação digital, automação e IA aplicada, Lean Six Sigma Black Belt, excelência operacional e PMO. Resultado medido em saúde, serviços e indústria.",
+        "welcome-text": "Consultor de Processos e <em>Projetos</em>",
+        "hero-kicker": "Francisco Bahia Pena · São Paulo e Belo Horizonte",
+        "hero-badge": "Lean Six Sigma Black Belt",
+        "hero-sub": "Transformação Digital, Automação e IA Aplicada · Lean Six Sigma Black Belt",
+        "hero-lead": "O que fica depois do projeto é o número. Setup de leitos 20% mais rápido, cerca de R$ 5 milhões por ano de economia e satisfação de 3,4 para 4,1.",
+        "m1-v": "20%",
+        "m1-l": "menos tempo no setup de leitos",
+        "m2-v": "≈ R$ 5 mi",
+        "m2-context": "Saúde",
+        "m2-l": "de economia por ano na Dasa",
+        "m3-v": "3,4 → 4,1",
+        "m3-context": "Serviços",
+        "m3-l": "satisfação no Apex Group",
+        "m4-v": "−50%",
+        "m4-context": "Tecnologia",
+        "m4-l": "rejeição de custos na Meta",
+        "cta-projects": "Ver resultados",
+        "voice-play": "Ouça na minha voz",
+        "voice-pause": "Pausar",
+        "skip-link": "Pular para o conteúdo",
+        "projects-header": "Projetos de transformação e resultados",
+        "projects-lead": "Selecione uma experiência para ver as entregas.",
+        "t0-period": "set/2026 – atual",
+        "t0-now": "Atual",
+        "t0-title": "SABESP",
+        "t0-role": "Consultor especialista de Projetos, Processos e Análise de Dados e Indicadores",
+        "t0-context": "Consultoria (PJ) em projetos, processos, dados e indicadores.",
+        "t0-b1": "Aplicativo em Power Apps para a gestão do portfólio de projetos, sobre listas do SharePoint, em uso.",
+        "t0-b2": "Calculadora de capacidade do time.",
+        "t0-b3": "Estrutura no Power Automate para visibilidade e estatísticas, com o histórico de aprovações e replanejamentos.",
+        "t0-b4": "Fluxo que envia, de tempos em tempos, o status dos projetos aos stakeholders.",
+        "t1-period": "jan/2025 – atual",
+        "t1-title": "BP · Beneficência Portuguesa",
+        "t1-role": "Consultor de Processos Lean e IA",
+        "t1-context": "PROADI-SUS “Lean nas Emergências”, em hospitais públicos. Projetos de transformação com resultado medido.",
+        "t1-b1": "Aplicativo de permanência e setup de leitos (React, TypeScript e Supabase): <strong>redução de 20% no tempo de setup</strong> frente à linha de base.",
+        "t1-b2": "Sistema de gestão Lean em 4 hospitais públicos (indicadores, boarding, NEDOCS e Kaizens). O dado sai da foto do quadro, passa por extração e validação com IA generativa e chega ao painel.",
+        "t1-b3": "Modelo de machine learning para permanência hospitalar prolongada, calibrado, <strong>AUC 0,688</strong>.",
+        "t1-b4": "Gestão visual no SUS: Kaizen A3, Kamishibai e Protocolo de Capacidade Plena, com governança de dados sob a LGPD.",
+        "tl-live": "No ar",
+        "tl-chip-leitos": "Gestão de leitos",
+        "tl-chip-calc": "Calculadora de leitos",
+        "tl-chip-cockpit": "Cockpit de hospitais",
+        "t2-period": "jan/2024 – jul/2024",
+        "t2-title": "Meta",
+        "t2-role": "Product Manager",
+        "t2-context": "Plataforma da jornada do colaborador.",
+        "t2-b1": "Squad de 8 pessoas. Produto de apontamento de horas: <strong>mais de 900 usuários por dia</strong>, usabilidade 4,3/5.",
+        "t2-b2": "<strong>Redução de 50%</strong> das rejeições de custos indevidos no fechamento contábil, no segundo trimestre de 2024.",
+        "t4-period": "fev/2023 – jan/2024",
+        "t4-title": "SETA Desenvolvimento Gerencial",
+        "t4-role": "Consultor de Processos e Performance",
+        "t4-b1": "Projetos de transformação em Banco Fibra, VR Benefícios, Puravida e MRS Logística: diagnóstico, mapeamento e implantação de melhorias.",
+        "t4-b2": "O resultado apareceu em lead time, acurácia, savings, custos evitados e receita incremental.",
+        "t4-b3": "Mentoria das equipes dos clientes para a melhoria continuar depois da consultoria.",
+        "t5-period": "fev/2021 – jan/2023",
+        "t5-title": "Apex Group",
+        "t5-role": "Coordenador de Processos e Performance",
+        "t5-b1": "Estruturei a área de Projetos e Qualidade e liderei o time, com direcionamento, acompanhamento das entregas e desenvolvimento das pessoas. Mais de 50 iniciativas.",
+        "t5-b2": "Satisfação de <strong>3,4 para 4,1</strong> (escala de 1 a 5) no segundo ano.",
+        "t5-b3": "Um dos responsáveis pelo carve-out da MAF DTVM em relação ao Banco Modal, no contexto da aquisição pelo Apex.",
+        "t6-period": "nov/2017 – jan/2021",
+        "t6-title": "Dasa",
+        "t6-role": "Especialista de Processos e Projetos, depois Coordenador de Processos e Performance - Digital",
+        "t6-b1": "Programa de excelência operacional (Lean Six Sigma e ágil): facilitação e mentoria de mais de 12 projetos, <strong>saving aproximado de R$ 5 milhões/ano</strong>. O projeto Black Belt de custo variável teve ganho estimado de R$ 1 milhão/ano, que pode já estar dentro desse total.",
+        "t6-b2": "OKRs, KPIs e ritos para mais de 30 produtos digitais, em 57 squads. Suporte ao CAPEX de Digital/TI, acima de R$ 80 milhões/ano, com contribuição para uma otimização de custos em torno de 14%.",
+        "t7-period": "2014 – 2017",
+        "t7-title": "Outras experiências",
+        "t7-b1": "3 Corações: modelo replicável de operação e gestão comercial, com padronização e treinamentos voltados a uma força de vendas de <strong>5.000 pessoas</strong>. Projeto de inadimplência comercial com meta de <strong>R$ 500 mil/ano</strong> (alvo, não economia realizada).",
+        "t7-b2": "Mercer (temporário): análises estatísticas, processamento de dados e relatórios de mercado.",
+        "t7-b3": "Usiminas: estágio em qualidade, nas rotinas do laboratório de ensaios mecânicos, durante a graduação.",
+        "media-header": "Na mídia",
+        "media-lead": "Melhoria contínua e experiência do cliente, da saúde ao mercado financeiro.",
+        "media-ms-badge": "Ministério da Saúde",
+        "media-ms-title": "Os 8 desperdícios do Lean",
+        "media-ms-desc": "Recorte da fala no Ministério da Saúde sobre dar nome aos desperdícios para conseguir enxergar e medir. Os exemplos vêm do hospital; os 8 tipos aparecem em qualquer operação de serviço.",
+        "media-hsa-badge": "Podcast · Hospital Santo Antônio",
+        "media-hsa-title": "Melhoria contínua na rotina da operação",
+        "media-hsa-desc": "Recorte da conversa no podcast do hospital sobre sustentar a melhoria no dia a dia, do gemba à liderança pelo exemplo.",
+        "media-careon-badge": "Careon Academy",
+        "media-careon-title": "NPS e CSAT: indicadores de experiência do cliente",
+        "media-careon-desc": "Trecho da aula de KPIs do curso Experiência do Paciente. NPS e CSAT nasceram para medir jornada, e servem tanto para o cliente quanto para o colaborador, em qualquer segmento.",
+        "media-valor-badge": "Valor Econômico",
+        "media-valor-title": "Apex fecha a compra da MAF",
+        "media-valor-desc": "A matéria cobre a compra da MAF, do grupo Modal, pelo Apex. Na operação, fui um dos responsáveis pelo carve-out da MAF DTVM.",
+        "media-valor-cta": "Ler matéria no Valor",
+        "about-me-header": "Sobre mim",
+        "cred1": "Lean Six Sigma Black Belt · SETA",
+        "cred2": "Gestão de projetos no padrão PMI/PMP, PMBOK",
+        "cred3": "Professional Scrum Master · Kanban KMP-I · OKR",
+        "cred4": "Pós em Analytics e Inteligência Artificial · FIA",
+        "cred5": "Pós em Qualidade e Produtividade · USP",
+        "about-me-text1": "Consultor de processos e projetos. Uno transformação digital, automação e IA aplicada ao Lean Six Sigma Black Belt. A trajetória é forte em saúde, e o mesmo método já mediu resultado em serviços, indústria e tecnologia.",
+        "about-me-text2": "Na Dasa, mais de 12 projetos de excelência operacional chegaram a cerca de <strong>R$ 5 milhões por ano</strong> de economia. No Apex Group, a satisfação foi de <strong>3,4 para 4,1</strong>. Na Meta, o produto da jornada do colaborador passou de <strong>900 usuários por dia</strong> e cortou pela metade as rejeições de custos indevidos.",
+        "about-me-text3": "Desde setembro de 2026, na SABESP, o trabalho é a gestão do portfólio de projetos. No PROADI-SUS, pela Beneficência Portuguesa, o aplicativo de setup de leitos reduziu o tempo em <strong>20%</strong>.",
+        "about-me-text4": "Formação: pós em Analytics e Inteligência Artificial (FIA), pós em Qualidade e Produtividade (USP, Fundação Vanzolini) e Engenharia Metalúrgica (UFOP). Ciência de Dados, na Comunidade DS, foi curso livre. Inglês avançado.",
+        "footer": "© 2026 Francisco Bahia Pena · Consultor de Processos e Projetos",
+        "recommendations-header": "Recomendações",
+        "recommendation1-text": "\"Desde o início, Francisco se destacou pela visão estratégica e pela capacidade de alinhar as necessidades dos stakeholders. Um dos aspectos mais notáveis é a habilidade de identificar e solucionar problemas rapidamente. A proatividade e a dedicação dele foram fundamentais para superar os desafios.\"",
+        "recommendation2-text": "\"Chico é um profissional extremamente comprometido, focado e competente, que veste a camisa para ajudar as demais áreas na construção de fluxos e processos. Trabalhamos no Apex Group e juntos construímos a nova área de atendimento ao cliente, com métricas definidas e processos robustos.\"",
+        "recommendation3-text": "\"Chico é altamente capacitado, habilidoso e alto astral. Tem uma energia e garra de dar gosto, postura de dono, toma a frente para construir, inovar e aprender. É referência no que faz, conhecido por sua capacidade de organização, estrutura e planejamento.\"",
+        "recommendation4-text": "\"O Chico é um excelente profissional: organizado, comprometido e empático. Vem se destacando cada vez mais na liderança da governança dos produtos digitais.\"",
+        "recommendation5-text": "\"Francisco foi um dos companheiros de estudo mais proativos e determinados que conheci na universidade. Sempre com foco nas metas e nunca faltando com os compromissos. Sem dúvida uma pessoa objetiva, flexível e de grande caráter.\"",
+        "recommendation6-text": "\"Francisco é certificado Lean Six Sigma Black Belt pela Seta Desenvolvimento Gerencial e eu fui seu mentor. Passou por 160 horas de treinamento técnico com nota final acima de 70% e demonstrou a aplicação prática dos conceitos em projeto de melhoria com impacto comprovado em indicador de negócio.\"",
+        "skills-header": "Habilidades",
+        "skills-lean-header": "Excelência operacional e melhoria contínua",
+        "skills-lean-1": "DMAIC, PDCA, A3",
+        "skills-lean-2": "VSM, tempo de ciclo e lead time",
+        "skills-lean-3": "Kaizen e BPMN",
+        "skills-ai-header": "IA aplicada e dados",
+        "skills-ai-1": "Python e machine learning",
+        "skills-ai-2": "IA generativa na extração e validação de dados",
+        "skills-ai-3": "Análise preditiva (AUC 0,688 em permanência hospitalar)",
+        "skills-dev-header": "Produtos digitais e low-code",
+        "skills-dev-1": "Power Apps, SharePoint e Power Automate",
+        "skills-dev-2": "React, TypeScript e Supabase",
+        "skills-dev-3": "JavaScript, HTML e Google Apps Script",
+        "skills-data-header": "Indicadores e dashboards",
+        "skills-data-1": "Power BI e dashboards",
+        "skills-data-2": "SQL e Excel",
+        "skills-data-3": "Indicadores de operação, tática e diretoria",
+        "skills-pm-header": "Gestão de projetos, portfólio e PMO",
+        "skills-pm-1": "Gestão de projetos no padrão PMI/PMP, PMBOK",
+        "skills-pm-2": "Professional Scrum Master e Kanban KMP-I",
+        "skills-pm-3": "OKR, priorização e governança",
+        "skills-lead-header": "Liderança e capacitação de equipes",
+        "skills-lead-1": "Liderança do time de Projetos e Qualidade",
+        "skills-lead-2": "Mentoria para a melhoria continuar no cliente",
+        "skills-lead-3": "Facilitação de projetos de melhoria",
+        "contact-header": "Contato",
+        "training": "Formação e métodos",
+        "flow-title": "IA generativa na gestão Lean hospitalar",
+        "flow-board": "Quadro",
+        "flow-extract": "Extração",
+        "flow-validate": "Validação",
+        "flow-panel": "Painel",
+        "stage-alt": "Francisco Bahia Pena palestrando",
+        "press-alt": "Manchete do Valor Econômico sobre a compra da MAF, do grupo Modal, pelo Apex",
+        "prev": "Recomendação anterior",
+        "next": "Próxima recomendação",
+        "menu-open": "Abrir menu",
+        "menu-close": "Fechar menu",
+        "nav-label": "Navegação principal",
+        "mail": "E-mail",
+        "quote-role-1": "Transformação Digital",
+        "quote-role-2": "Customer Success",
+        "quote-role-3": "Operações",
+        "quote-role-4": "Governança Digital",
+        "quote-role-5": "UFOP",
+        "quote-role-6": "Seta Desenvolvimento",
+        "quote-name-1": "Liderança · Digital",
+        "quote-name-3": "Colega de time",
+        "quote-name-4": "Gestão · Produtos",
+        "quote-name-5": "Universidade",
+        "quote-name-6": "Mentor · Black Belt"
+    },
+    "en": {
+        "nav-projects": "Results",
+        "nav-about": "About",
+        "nav-recommendations": "Recommendations",
+        "nav-skills": "Skills",
+        "nav-contact": "Contact",
+        "nav-media": "In the media",
+        "doc-title": "Francisco Bahia Pena · Process and Project Consultant | Applied AI",
+        "doc-description": "Process and Project Consultant. Digital transformation, automation and applied AI, Lean Six Sigma Black Belt, operational excellence and PMO. Measured results in healthcare, services and industry.",
+        "welcome-text": "Process and <em>Project</em> Consultant",
+        "hero-kicker": "Francisco Bahia Pena · São Paulo and Belo Horizonte",
+        "hero-badge": "Lean Six Sigma Black Belt",
+        "hero-sub": "Digital Transformation, Automation and Applied AI · Lean Six Sigma Black Belt",
+        "hero-lead": "The results outlast the projects. Bed setup was 20% faster, annual savings came to about R$ 5 million, and satisfaction rose from 3.4 to 4.1.",
+        "m1-v": "20%",
+        "m1-l": "less time in bed setup",
+        "m2-v": "≈ R$ 5m",
+        "m2-context": "Healthcare",
+        "m2-l": "in annual savings at Dasa",
+        "m3-v": "3.4 → 4.1",
+        "m3-context": "Services",
+        "m3-l": "satisfaction at Apex Group",
+        "m4-v": "−50%",
+        "m4-context": "Technology",
+        "m4-l": "cost rejections at Meta",
+        "cta-projects": "See results",
+        "voice-play": "Hear it in my voice",
+        "voice-pause": "Pause",
+        "skip-link": "Skip to content",
+        "projects-header": "Transformation projects and results",
+        "projects-lead": "Select an experience to see what was delivered.",
+        "t0-period": "Sep 2026 – present",
+        "t0-now": "Current",
+        "t0-title": "SABESP",
+        "t0-role": "Specialist consultant, Projects, Processes and Data & Indicators Analysis",
+        "t0-context": "Consulting engagement (contractor) in projects, processes, data and indicators.",
+        "t0-b1": "A Power Apps application for project portfolio management, on SharePoint lists, in use.",
+        "t0-b2": "A team capacity calculator.",
+        "t0-b3": "A Power Automate structure for visibility and statistics, with the history of approvals and reschedules.",
+        "t0-b4": "A flow that periodically sends project status to stakeholders.",
+        "t1-period": "Jan 2025 – present",
+        "t1-title": "BP · Beneficência Portuguesa",
+        "t1-role": "Lean Process and AI Consultant",
+        "t1-context": "PROADI-SUS “Lean in Emergency Care”, in public hospitals. Transformation projects with a measured result.",
+        "t1-b1": "Length-of-stay and bed setup app (React, TypeScript and Supabase): <strong>20% reduction in setup time</strong> versus the baseline.",
+        "t1-b2": "Lean management system in 4 public hospitals (indicators, boarding, NEDOCS and Kaizens). Data moves from a photo of the board, through extraction and validation with generative AI, to the panel.",
+        "t1-b3": "Calibrated machine-learning model for prolonged hospital stay, <strong>AUC 0.688</strong>.",
+        "t1-b4": "Visual management in the SUS: A3 Kaizen, Kamishibai and the Full Capacity Protocol, with data governance under the LGPD.",
+        "tl-live": "Live",
+        "tl-chip-leitos": "Bed management",
+        "tl-chip-calc": "Bed calculator",
+        "tl-chip-cockpit": "Hospitals cockpit",
+        "t2-period": "Jan 2024 – Jul 2024",
+        "t2-title": "Meta",
+        "t2-role": "Product Manager",
+        "t2-context": "Employee-journey platform.",
+        "t2-b1": "Squad of 8. Time-tracking product: <strong>over 900 users a day</strong>, usability 4.3/5.",
+        "t2-b2": "<strong>50% reduction</strong> in improper cost rejections at accounting close, in the second quarter of 2024.",
+        "t4-period": "Feb 2023 – Jan 2024",
+        "t4-title": "SETA Desenvolvimento Gerencial",
+        "t4-role": "Process and Performance Consultant",
+        "t4-b1": "Transformation projects at Banco Fibra, VR Benefícios, Puravida and MRS Logística: diagnosis, mapping and implementation of improvements.",
+        "t4-b2": "The result showed up in lead time, accuracy, savings, avoided cost and incremental revenue.",
+        "t4-b3": "Mentored the clients' teams so the improvement would hold after the engagement.",
+        "t5-period": "Feb 2021 – Jan 2023",
+        "t5-title": "Apex Group",
+        "t5-role": "Process and Performance Coordinator",
+        "t5-b1": "Built the Projects & Quality area and led the team, with direction, delivery follow-up and people development. More than 50 initiatives.",
+        "t5-b2": "Satisfaction from <strong>3.4 to 4.1</strong> (scale of 1 to 5) in the second year.",
+        "t5-b3": "One of the people responsible for the MAF DTVM carve-out from Banco Modal, in the context of the acquisition by Apex.",
+        "t6-period": "Nov 2017 – Jan 2021",
+        "t6-title": "Dasa",
+        "t6-role": "Process and Project Specialist, then Digital Process and Performance Coordinator",
+        "t6-b1": "Operational excellence program (Lean Six Sigma and agile): facilitation and mentoring of more than 12 projects, <strong>about R$ 5 million a year in savings</strong>. The Black Belt project on variable cost had an estimated gain of R$ 1 million a year, which may already sit inside that total.",
+        "t6-b2": "OKRs, KPIs and routines for more than 30 digital products, across 57 squads. Budget support for Digital/IT CAPEX above R$ 80 million a year, contributing to a cost optimization of about 14%.",
+        "t7-period": "2014 – 2017",
+        "t7-title": "Earlier experience",
+        "t7-b1": "3 Corações: a replicable model of commercial operation and management, with standards and training aimed at a <strong>5,000-person sales force</strong>. A commercial delinquency project with a target of <strong>R$ 500 thousand a year</strong> (a target, not realized savings).",
+        "t7-b2": "Mercer (temporary): statistical analysis, data processing and market reports.",
+        "t7-b3": "Usiminas: quality internship in the mechanical testing lab, during the degree.",
+        "media-header": "In the media",
+        "media-lead": "Continuous improvement and customer experience, from healthcare to financial markets.",
+        "media-ms-badge": "Ministry of Health (Brazil)",
+        "media-ms-title": "The 8 wastes of Lean",
+        "media-ms-desc": "Clip from a talk at Brazil's Ministry of Health on naming wastes so you can see and measure them. The examples come from hospitals; the 8 types show up in any service operation.",
+        "media-hsa-badge": "Podcast · Hospital Santo Antônio",
+        "media-hsa-title": "Continuous improvement in day-to-day operations",
+        "media-hsa-desc": "Excerpt from the hospital's podcast on sustaining improvement in the daily routine, from gemba to leading by example.",
+        "media-careon-badge": "Careon Academy",
+        "media-careon-title": "NPS and CSAT: measuring customer experience",
+        "media-careon-desc": "Excerpt from the KPI class in the Patient Experience course. NPS and CSAT were built to measure journeys, and they work for customers and employees alike, in any industry.",
+        "media-valor-badge": "Valor Econômico",
+        "media-valor-title": "Apex closes the purchase of MAF",
+        "media-valor-desc": "The article covers Apex's purchase of MAF, from the Modal group. In the operation, I was one of the people responsible for the MAF DTVM carve-out.",
+        "media-valor-cta": "Read the article",
+        "about-me-header": "About me",
+        "cred1": "Lean Six Sigma Black Belt · SETA",
+        "cred2": "Project management in the PMI/PMP, PMBOK standard",
+        "cred3": "Professional Scrum Master · Kanban KMP-I · OKR",
+        "cred4": "Postgraduate degree in Analytics and Artificial Intelligence · FIA",
+        "cred5": "Postgraduate degree in Quality and Productivity · USP",
+        "about-me-text1": "Process and project consultant. I bring digital transformation, automation and applied AI together with a Lean Six Sigma Black Belt. The track record is strong in healthcare, and the same method has already measured results in services, industry and technology.",
+        "about-me-text2": "At Dasa, more than 12 operational-excellence projects reached about <strong>R$ 5 million a year</strong> in savings. At Apex Group, satisfaction went from <strong>3.4 to 4.1</strong>. At Meta, the employee-journey product passed <strong>900 users a day</strong> and cut improper cost rejections in half.",
+        "about-me-text3": "Since September 2026, at SABESP, the work is project portfolio management. In PROADI-SUS, at Beneficência Portuguesa, the bed setup app cut the time by <strong>20%</strong>.",
+        "about-me-text4": "Education: postgraduate degree in Analytics and Artificial Intelligence (FIA), postgraduate degree in Quality and Productivity (USP, Fundação Vanzolini) and Metallurgical Engineering (UFOP). Data Science at Comunidade DS was a free course, not a graduate degree. Advanced English.",
+        "footer": "© 2026 Francisco Bahia Pena · Process and Project Consultant",
+        "recommendations-header": "Recommendations",
+        "recommendation1-text": "\"From the beginning, Francisco stood out for his strategic vision and ability to align stakeholder needs. One of his most notable traits is quickly identifying and solving problems. His proactivity and dedication were fundamental to overcoming challenges.\"",
+        "recommendation2-text": "\"Chico is an extremely committed, focused and competent professional who goes above and beyond to help other areas build workflows and processes. We worked at Apex Group and together built the new customer service area, with defined metrics and robust processes.\"",
+        "recommendation3-text": "\"Chico is highly skilled, capable and full of energy. He shows ownership, takes the initiative to build, innovate and learn. He is a reference in what he does, known for his organization, structure and planning.\"",
+        "recommendation4-text": "\"Chico is an excellent professional: organized, committed and empathetic. He has increasingly stood out leading digital product governance.\"",
+        "recommendation5-text": "\"Francisco was one of the most proactive and determined study companions I met at university. Always focused on his goals and never missing commitments. Undoubtedly an objective, flexible person of great character.\"",
+        "recommendation6-text": "\"Francisco is Lean Six Sigma Black Belt certified by Seta Desenvolvimento Gerencial, and I was his mentor. He completed 160 hours of technical training with a final grade above 70% and demonstrated the practical application of the concepts in an improvement project with proven impact on a business indicator.\"",
+        "skills-header": "Skills",
+        "skills-lean-header": "Operational excellence and continuous improvement",
+        "skills-lean-1": "DMAIC, PDCA, A3",
+        "skills-lean-2": "VSM, cycle time and lead time",
+        "skills-lean-3": "Kaizen and BPMN",
+        "skills-ai-header": "Applied AI and data",
+        "skills-ai-1": "Python and machine learning",
+        "skills-ai-2": "Generative AI in data extraction and validation",
+        "skills-ai-3": "Predictive analysis (AUC 0.688 on hospital stay)",
+        "skills-dev-header": "Digital products and low-code",
+        "skills-dev-1": "Power Apps, SharePoint and Power Automate",
+        "skills-dev-2": "React, TypeScript and Supabase",
+        "skills-dev-3": "JavaScript, HTML and Google Apps Script",
+        "skills-data-header": "Metrics and dashboards",
+        "skills-data-1": "Power BI and dashboards",
+        "skills-data-2": "SQL and Excel",
+        "skills-data-3": "Operational, tactical and executive indicators",
+        "skills-pm-header": "Project management, portfolio management and PMO",
+        "skills-pm-1": "Project management in the PMI/PMP, PMBOK standard",
+        "skills-pm-2": "Professional Scrum Master and Kanban KMP-I",
+        "skills-pm-3": "OKR, prioritization and governance",
+        "skills-lead-header": "Team leadership and training",
+        "skills-lead-1": "Led the Projects & Quality team",
+        "skills-lead-2": "Mentoring so the improvement holds at the client",
+        "skills-lead-3": "Facilitation of improvement projects",
+        "contact-header": "Contact",
+        "training": "Training and methods",
+        "flow-title": "Generative AI in hospital Lean management",
+        "flow-board": "Board",
+        "flow-extract": "Extract",
+        "flow-validate": "Validate",
+        "flow-panel": "Dashboard",
+        "stage-alt": "Francisco Bahia Pena giving a talk",
+        "press-alt": "Valor Econômico headline on the purchase of MAF from the Modal group by Apex",
+        "prev": "Previous recommendation",
+        "next": "Next recommendation",
+        "menu-open": "Open menu",
+        "menu-close": "Close menu",
+        "nav-label": "Main navigation",
+        "mail": "Email",
+        "quote-role-1": "Digital Transformation",
+        "quote-role-2": "Customer Success",
+        "quote-role-3": "Operations",
+        "quote-role-4": "Digital Governance",
+        "quote-role-5": "UFOP",
+        "quote-role-6": "Seta Desenvolvimento",
+        "quote-name-1": "Digital leadership",
+        "quote-name-3": "Teammate",
+        "quote-name-4": "Product management",
+        "quote-name-5": "University",
+        "quote-name-6": "Black Belt mentor"
+    }
+};
 
-        <footer class="footer">
-            <div class="container">
-                <p>© 2026 Francisco Bahia Pena · Melhoria Contínua e IA Aplicada</p>
-            </div>
-        </footer>
-    </div>
+const root = document.documentElement;
+const nav = document.getElementById('nav-main');
+const menu = document.getElementById('menu-toggle');
+const voice = document.getElementById('voice-btn');
+const audio = document.getElementById('hero-audio');
+const quotes = [...document.querySelectorAll('.quote')];
+const count = document.getElementById('quote-count');
+let language = 'pt';
+let currentQuote = 0;
 
-    <!-- ===================== Scripts ===================== -->
-    <script>
-        const translations = {
-            pt: {
-                'nav-projects': 'Resultados', 'nav-about': 'Sobre', 'nav-recommendations': 'Recomendações',
-                'nav-skills': 'Habilidades', 'nav-contact': 'Contato', 'nav-media': 'Na mídia',
+function setMenu(open) {
+    menu.setAttribute('aria-expanded', String(open));
+    menu.setAttribute('aria-label', translations[language][open ? 'menu-close' : 'menu-open']);
+    nav.classList.toggle('open', open);
+}
 
-                'welcome-text': 'IA e Lean aplicados pra escalar eficiência em operações reais.',
-                'hero-badge': 'Melhoria Contínua e IA Aplicada · Black Belt · Soluções Digitais',
-                'cta-projects': 'Ver resultados',
-                'voice-play': 'OUÇA NA MINHA VOZ', 'voice-pause': 'PAUSAR',
-                'skip-link': 'Pular pro conteúdo',
+function syncVoice() {
+    const playing = !audio.paused && !audio.ended;
+    voice.setAttribute('aria-pressed', String(playing));
+    document.getElementById('voice-label').textContent = translations[language][playing ? 'voice-pause' : 'voice-play'];
+}
 
-                'projects-eyebrow': 'Trajetória',
-                'projects-header': 'Resultados na prática',
-                'projects-lead': 'Resultado real e medido, projeto a projeto.',
+function showQuote(index) {
+    currentQuote = (index + quotes.length) % quotes.length;
+    quotes.forEach((quote, position) => { quote.hidden = position !== currentQuote; });
+    count.textContent = (currentQuote + 1) + ' / ' + quotes.length;
+}
 
-                't1-period': '2025 - hoje',
-                't1-title': 'BP · Beneficência Portuguesa',
-                't1-role': 'Consultor',
-                't1-context': 'Consultor do Lean nas Emergências (PROADI-SUS, Ministério da Saúde): redução de superlotação e eficiência em hospitais públicos.',
-                't1-b1': 'Aplicativo de gestão de permanência e setup de leitos, desenvolvido com apoio de IA: <strong>redução de 20% no tempo de setup</strong>',
-                't1-b2': 'Machine Learning pra predição de permanência prolongada (modelo calibrado, AUC 0.688)',
-                't1-b3': 'Dashboards de indicadores assistenciais e operacionais em tempo real',
-                't1-b4': 'Gestão visual no SUS: Kaizen A3, Kamishibai e Protocolo de Capacidade Plena',
-                'tl-live': 'No ar',
-                'tl-chip-leitos': 'Gestão de leitos', 'tl-chip-calc': 'Calculadora de leitos', 'tl-chip-cockpit': 'Cockpit de hospitais',
-                't2-period': '2024',
-                't2-title': 'Meta',
-                't2-role': 'Product Manager',
-                't2-context': 'Plataforma digital da jornada do colaborador.',
-                't2-b1': 'Squad de 8 pessoas; produto usado por toda a companhia: <strong>+900 usuários/dia</strong>, usabilidade 4,3/5',
-                't2-b2': '<strong>Redução de 50%</strong> nas rejeições de custos no fechamento contábil',
-                't4-period': '2023 - 2024',
-                't4-title': 'SETA',
-                't4-role': 'Consultor de Processos, Performance e Customer Success',
-                't4-b1': 'Diagnóstico e redesenho de processos em clientes multissetoriais: Banco Fibra, VR Benefícios, Puravida e MRS Logística',
-                't4-b2': 'Resultados medidos em cada frente: <strong>redução de lead time, ganhos de acuracidade e custos evitados</strong>, com melhoria de satisfação',
-                't4-b3': 'Mentoria das equipes internas dos clientes pra sustentar as melhorias depois da consultoria',
-                't5-period': '2021 - 2023',
-                't5-title': 'Apex Group',
-                't5-role': 'Coordenador de Processos e Performance',
-                't5-b1': 'Estruturei a área de Projetos & Qualidade; mais de 50 iniciativas estratégicas',
-                't5-b2': 'Satisfação de clientes de <strong>3,4 pra 4,1</strong>; carve-out da MAF DTVM que viabilizou a aquisição pelo Apex',
-                't6-period': '2017 - 2021',
-                't6-title': 'Dasa',
-                't6-role': 'Especialista → Coordenador',
-                't6-b1': 'Programa de Excelência Operacional (Lean + Ágil): 12+ projetos facilitados, <strong>~R$5M/ano em savings</strong>',
-                't6-b2': 'OKRs e KPIs de 30+ produtos digitais em 57 squads; CAPEX de R$80M/ano com <strong>~14% de otimização</strong>',
-                't7-period': '2014 - 2017',
-                't7-title': 'Outras experiências',
-                't7-b1': '3 Corações: modelo replicável de gestão comercial (processos, padronização e treinamento) pra força de vendas de <strong>5.000 pessoas</strong>, e Green Belt de redução de inadimplência com alvo de <strong>R$500 mil/ano</strong>',
-                't7-b2': 'Mercer: análises estatísticas pra relatórios de mercado em consultoria de capital humano',
-                't7-b3': 'Usiminas: início em qualidade, otimizando as rotinas do laboratório de ensaios mecânicos',
+function updateLanguage(lang) {
+    language = lang === 'en' ? 'en' : 'pt';
+    const copy = translations[language];
+    root.lang = language === 'pt' ? 'pt-BR' : 'en';
+    document.title = copy['doc-title'];
+    document.querySelectorAll('[data-key]').forEach(el => { el.innerHTML = copy[el.dataset.key]; });
+    document.querySelectorAll('[data-label]').forEach(el => { el.setAttribute('aria-label', copy[el.dataset.label]); });
+    document.querySelectorAll('[data-alt]').forEach(el => { el.alt = copy[el.dataset.alt]; });
+    document.querySelectorAll('[data-lang]').forEach(btn => {
+        btn.setAttribute('aria-pressed', String(btn.dataset.lang === language));
+    });
+    document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]').forEach(meta => {
+        meta.content = copy['doc-description'];
+    });
+    document.querySelectorAll('meta[property="og:title"], meta[name="twitter:title"]').forEach(meta => {
+        meta.content = document.title;
+    });
+    const source = language === 'pt' ? 'assets/hero-vo.mp3' : 'assets/hero-vo-en.mp3';
+    if (audio.getAttribute('src') !== source) {
+        const resume = !audio.paused && !audio.ended;
+        audio.pause();
+        audio.setAttribute('src', source);
+        audio.load();
+        if (resume) audio.play().catch(syncVoice);
+    }
+    setMenu(menu.getAttribute('aria-expanded') === 'true');
+    syncVoice();
+}
 
-                'media-eyebrow': 'Falas e imprensa',
-                'media-header': 'Na mídia',
-                'media-lead': 'Melhoria contínua e experiência do cliente, da saúde ao mercado financeiro.',
-                'media-ms-badge': 'Ministério da Saúde',
-                'media-ms-title': 'Os 8 desperdícios do Lean',
-                'media-ms-desc': 'Recorte da fala no Ministério da Saúde sobre dar nome aos desperdícios para conseguir enxergar e medir. Os exemplos vêm do hospital; os 8 tipos aparecem em qualquer operação de serviço.',
-                'media-hsa-badge': 'Podcast · Hospital Santo Antônio',
-                'media-hsa-title': 'Melhoria contínua na rotina da operação',
-                'media-hsa-desc': 'Recorte da conversa no podcast do hospital sobre sustentar a melhoria no dia a dia, do gemba à liderança pelo exemplo.',
-                'media-careon-badge': 'Careon Academy',
-                'media-careon-title': 'NPS e CSAT: indicadores de experiência do cliente',
-                'media-careon-desc': 'Trecho da aula de KPIs do curso Experiência do Paciente. NPS e CSAT nasceram para medir jornada, e servem tanto para o cliente quanto para o colaborador, em qualquer segmento.',
-                'media-valor-badge': 'Valor Econômico',
-                'media-valor-title': 'Integração na fusão Apex Partners × MAF',
-                'media-valor-desc': 'Cobertura da fusão das duas gestoras, com atuação à frente dos projetos de integração. Melhoria de processos e gerenciamento de projetos complexos, também no mercado financeiro.',
-                'media-valor-cta': 'Ler matéria no Valor',
-
-                'about-me-header': 'Sobre mim',
-                'cred1': 'Black Belt & Green Belt Lean Six Sigma',
-                'cred2': 'PMP · Scrum (PSM) · Kanban (KMP) · OKR',
-                'cred3': 'Pós em Analytics & IA (FIA) + Data Science',
-                'cred4': 'Consultor Lean & IA · PROADI-SUS',
-                'about-me-text1': 'Atuo há mais de 10 anos em eficiência operacional, unindo <strong>Lean Six Sigma, Ciência de Dados, IA e soluções digitais</strong> pra gerar resultado mensurável em saúde, indústria, tecnologia e serviços.',
-                'about-me-text2': 'Passei por Usiminas, Mercer, 3 Corações e Dasa, onde liderei a governança de produtos digitais com KPIs e OKRs em <strong>57 squads</strong>. Fui <strong>Product Manager na consultoria Meta</strong> e hoje sou consultor de processos e IA na saúde pública pelo PROADI-SUS, levando Lean pras emergências do SUS.',
-                'about-me-text3': '<strong>Formação:</strong> Pós em Analytics e IA (FIA), Ciência de Dados (Comunidade DS), Pós em Qualidade e Produtividade (USP) e Engenharia (UFOP).',
-
-                'rec-eyebrow': 'O que dizem', 'recommendations-header': 'Recomendações',
-                'recommendation1-text': '"Desde o início, Francisco se destacou pela visão estratégica e pela capacidade de alinhar as necessidades dos stakeholders. Um dos aspectos mais notáveis é a habilidade de identificar e solucionar problemas rapidamente. A proatividade e a dedicação dele foram fundamentais para superar os desafios."',
-                'recommendation2-text': '"Chico é um profissional extremamente comprometido, focado e competente, que veste a camisa para ajudar as demais áreas na construção de fluxos e processos. Trabalhamos no Apex Group e juntos construímos a nova área de atendimento ao cliente, com métricas definidas e processos robustos."',
-                'recommendation3-text': '"Chico é altamente capacitado, habilidoso e alto astral. Tem uma energia e garra de dar gosto, postura de dono, toma a frente para construir, inovar e aprender. É referência no que faz, conhecido por sua capacidade de organização, estrutura e planejamento."',
-                'recommendation4-text': '"O Chico é um excelente profissional: organizado, comprometido e empático. Vem se destacando cada vez mais na liderança da governança dos produtos digitais."',
-                'recommendation5-text': '"Francisco foi um dos companheiros de estudo mais proativos e determinados que conheci na universidade. Sempre com foco nas metas e nunca faltando com os compromissos. Sem dúvida uma pessoa objetiva, flexível e de grande caráter."',
-                'recommendation6-text': '"Francisco é certificado Lean Six Sigma Black Belt pela Seta Desenvolvimento Gerencial e eu fui seu mentor. Passou por 160 horas de treinamento técnico com nota final acima de 70% e demonstrou a aplicação prática dos conceitos em projeto de melhoria com impacto comprovado em indicador de negócio."',
-
-                'skills-eyebrow': 'Como trabalho', 'skills-header': 'Habilidades',
-                'skills-lean-header': 'Melhoria Contínua & Lean Six Sigma',
-                'skills-lean-1': 'DMAIC, PDCA, A3', 'skills-lean-2': 'VSM, Takt/Lead/Cycle Time', 'skills-lean-3': 'Kaizen, FMEA, BPMN',
-                'skills-ai-header': 'IA aplicada & Ciência de Dados',
-                'skills-ai-1': 'Python, Machine Learning', 'skills-ai-2': 'LLMs, agentes e automação', 'skills-ai-3': 'Análise preditiva (ex.: AUC 0.688 em tempo de permanência)',
-                'skills-dev-header': 'Produtos digitais & Low-code',
-                'skills-dev-1': 'React, TypeScript', 'skills-dev-2': 'Supabase, no-code', 'skills-dev-3': 'Deploy e automação',
-                'skills-data-header': 'Dados & Visualização',
-                'skills-data-1': 'SQL, ETL', 'skills-data-2': 'Power BI, dashboards', 'skills-data-3': 'Pandas, Streamlit',
-                'skills-pm-header': 'Gestão de Projetos',
-                'skills-pm-1': 'PMP', 'skills-pm-2': 'Scrum (PSM), Kanban (KMP)', 'skills-pm-3': 'OKR, indicadores e governança',
-                'skills-lead-header': 'Liderança & Impacto',
-                'skills-lead-1': 'Facilitação de projetos de melhoria', 'skills-lead-2': 'Governança de produtos em escala', 'skills-lead-3': 'Problema resolvido e medido no indicador',
-
-                'contact-eyebrow': 'Vamos conversar', 'contact-header': 'Contato', 'cv': 'Currículo'
-            },
-            en: {
-                'nav-projects': 'Results', 'nav-about': 'About', 'nav-recommendations': 'Recommendations',
-                'nav-skills': 'Skills', 'nav-contact': 'Contact', 'nav-media': 'In the media',
-
-                'welcome-text': 'AI and Lean applied to scale efficiency in real operations.',
-                'hero-badge': 'Continuous Improvement & Applied AI · Black Belt · Digital Solutions',
-                'cta-projects': 'See results',
-                'voice-play': 'HEAR IT IN MY VOICE', 'voice-pause': 'PAUSE',
-                'skip-link': 'Skip to content',
-
-                'projects-eyebrow': 'Track record',
-                'projects-header': 'Results in practice',
-                'projects-lead': 'Real, measured results, project by project.',
-
-                't1-period': '2025 - today',
-                't1-title': 'BP · Beneficência Portuguesa',
-                't1-role': 'Consultant',
-                't1-context': "Consultant for Lean in Emergency Care (PROADI-SUS, Brazil's Ministry of Health): reducing overcrowding and improving efficiency in public hospitals.",
-                't1-b1': 'Length-of-stay and bed setup management app, built with AI support: <strong>20% reduction in setup time</strong>',
-                't1-b2': 'Machine Learning to predict prolonged length of stay (calibrated model, AUC 0.688)',
-                't1-b3': 'Real-time dashboards of clinical and operational indicators',
-                't1-b4': 'Visual management in SUS hospitals: A3 Kaizen, Kamishibai and Full Capacity Protocol',
-                'tl-live': 'Live',
-                'tl-chip-leitos': 'Bed management', 'tl-chip-calc': 'Bed calculator', 'tl-chip-cockpit': 'Hospitals cockpit',
-                't2-period': '2024',
-                't2-title': 'Meta',
-                't2-role': 'Product Manager',
-                't2-context': 'Digital platform for the employee journey.',
-                't2-b1': '8-person squad; product used company-wide: <strong>+900 users/day</strong>, 4.3/5 usability',
-                't2-b2': '<strong>50% reduction</strong> in cost rejections at monthly close',
-                't4-period': '2023 - 2024',
-                't4-title': 'SETA',
-                't4-role': 'Process, Performance & Customer Success Consultant',
-                't4-b1': 'Process diagnosis and redesign for clients across industries: Banco Fibra, VR Benefícios, Puravida and MRS Logística',
-                't4-b2': 'Measured results on every front: <strong>shorter lead times, accuracy gains and avoided costs</strong>, with improved satisfaction',
-                't4-b3': "Mentored clients' internal teams to sustain the improvements after the engagement",
-                't5-period': '2021 - 2023',
-                't5-title': 'Apex Group',
-                't5-role': 'Process & Performance Coordinator',
-                't5-b1': 'Built the Projects & Quality area; over 50 strategic initiatives',
-                't5-b2': 'Customer satisfaction from <strong>3.4 to 4.1</strong>; MAF DTVM carve-out that enabled the acquisition by Apex',
-                't6-period': '2017 - 2021',
-                't6-title': 'Dasa',
-                't6-role': 'Specialist → Coordinator',
-                't6-b1': 'Operational Excellence program (Lean + Agile): 12+ projects facilitated, <strong>~R$5M/year in savings</strong>',
-                't6-b2': 'OKRs and KPIs for 30+ digital products across 57 squads; R$80M/year CAPEX with <strong>~14% optimization</strong>',
-                't7-period': '2014 - 2017',
-                't7-title': 'Earlier experience',
-                't7-b1': '3 Corações: replicable commercial management model (processes, standards and training) for a <strong>5,000-person sales force</strong>, plus a delinquency-reduction Green Belt targeting <strong>R$500K/year</strong>',
-                't7-b2': 'Mercer: statistical analysis for market reports in human capital consulting',
-                't7-b3': 'Usiminas: started out in quality, optimizing mechanical testing lab routines',
-
-                'media-eyebrow': 'Talks & press',
-                'media-header': 'In the media',
-                'media-lead': 'Continuous improvement and customer experience, from healthcare to financial markets.',
-                'media-ms-badge': 'Ministry of Health (Brazil)',
-                'media-ms-title': 'The 8 wastes of Lean',
-                'media-ms-desc': 'Clip from a talk at Brazil\'s Ministry of Health on naming wastes so you can see and measure them. The examples come from hospitals; the 8 types show up in any service operation.',
-                'media-hsa-badge': 'Podcast · Hospital Santo Antônio',
-                'media-hsa-title': 'Continuous improvement in day-to-day operations',
-                'media-hsa-desc': 'Excerpt from the hospital\'s podcast on sustaining improvement in the daily routine, from gemba to leading by example.',
-                'media-careon-badge': 'Careon Academy',
-                'media-careon-title': 'NPS and CSAT: measuring customer experience',
-                'media-careon-desc': 'Excerpt from the KPI class in the Patient Experience course. NPS and CSAT were built to measure journeys, and they work for customers and employees alike, in any industry.',
-                'media-valor-badge': 'Valor Econômico',
-                'media-valor-title': 'Apex Partners × MAF merger integration',
-                'media-valor-desc': 'Press coverage of the two asset managers\' merger, leading the integration projects. Process improvement and complex project management, in financial markets as well.',
-                'media-valor-cta': 'Read the article',
-
-                'about-me-header': 'About me',
-                'cred1': 'Lean Six Sigma Black Belt & Green Belt',
-                'cred2': 'PMP · Scrum (PSM) · Kanban (KMP) · OKR',
-                'cred3': 'Postgrad in Analytics & AI (FIA) + Data Science',
-                'cred4': 'Lean & AI Consultant · PROADI-SUS',
-                'about-me-text1': 'For over 10 years I have worked in operational efficiency, combining <strong>Lean Six Sigma, Data Science, AI and digital solutions</strong> to deliver measurable results in healthcare, industry, technology and services.',
-                'about-me-text2': 'I came up through Usiminas, Mercer, 3 Corações and Dasa, where I led the governance of digital products with KPIs and OKRs across <strong>57 squads</strong>. I was a <strong>Product Manager at Meta, a Brazilian consulting firm</strong>, and today I am a process and AI consultant in public health through PROADI-SUS, bringing Lean to SUS emergency rooms.',
-                'about-me-text3': '<strong>Education:</strong> Postgrad in Analytics & AI (FIA), Data Science (Comunidade DS), Postgrad in Quality & Productivity (USP) and Engineering (UFOP).',
-
-                'rec-eyebrow': 'What people say', 'recommendations-header': 'Recommendations',
-                'recommendation1-text': '"From the beginning, Francisco stood out for his strategic vision and ability to align stakeholder needs. One of his most notable traits is quickly identifying and solving problems. His proactivity and dedication were fundamental to overcoming challenges."',
-                'recommendation2-text': '"Chico is an extremely committed, focused and competent professional who goes above and beyond to help other areas build workflows and processes. We worked at Apex Group and together built the new customer service area, with defined metrics and robust processes."',
-                'recommendation3-text': '"Chico is highly skilled, capable and full of energy. He shows ownership, takes the initiative to build, innovate and learn. He is a reference in what he does, known for his organization, structure and planning."',
-                'recommendation4-text': '"Chico is an excellent professional: organized, committed and empathetic. He has increasingly stood out leading digital product governance."',
-                'recommendation5-text': '"Francisco was one of the most proactive and determined study companions I met at university. Always focused on his goals and never missing commitments. Undoubtedly an objective, flexible person of great character."',
-                'recommendation6-text': '"Francisco is Lean Six Sigma Black Belt certified by Seta Desenvolvimento Gerencial, and I was his mentor. He completed 160 hours of technical training with a final grade above 70% and demonstrated the practical application of the concepts in an improvement project with proven impact on a business indicator."',
-
-                'skills-eyebrow': 'How I work', 'skills-header': 'Skills',
-                'skills-lean-header': 'Continuous Improvement & Lean Six Sigma',
-                'skills-lean-1': 'DMAIC, PDCA, A3', 'skills-lean-2': 'VSM, Takt/Lead/Cycle Time', 'skills-lean-3': 'Kaizen, FMEA, BPMN',
-                'skills-ai-header': 'Applied AI & Data Science',
-                'skills-ai-1': 'Python, Machine Learning', 'skills-ai-2': 'LLMs, agents and automation', 'skills-ai-3': 'Predictive analytics (e.g. 0.688 AUC on length of stay)',
-                'skills-dev-header': 'Digital Products & Low-code',
-                'skills-dev-1': 'React, TypeScript', 'skills-dev-2': 'Supabase, no-code', 'skills-dev-3': 'Deploy and automation',
-                'skills-data-header': 'Data & Visualization',
-                'skills-data-1': 'SQL, ETL', 'skills-data-2': 'Power BI, dashboards', 'skills-data-3': 'Pandas, Streamlit',
-                'skills-pm-header': 'Project Management',
-                'skills-pm-1': 'PMP', 'skills-pm-2': 'Scrum (PSM), Kanban (KMP)', 'skills-pm-3': 'OKR, metrics and governance',
-                'skills-lead-header': 'Leadership & Impact',
-                'skills-lead-1': 'Facilitating improvement projects', 'skills-lead-2': 'Governing products at scale', 'skills-lead-3': 'Problems solved and measured in the metric',
-
-                'contact-eyebrow': "Let's talk", 'contact-header': 'Contact', 'cv': 'Resume'
-            }
-        };
-
-        function updateLanguage(lang) {
-            document.documentElement.lang = lang === 'en' ? 'en' : 'pt';
-            document.querySelectorAll('[data-key]').forEach(el => {
-                const key = el.getAttribute('data-key');
-                if (translations[lang] && translations[lang][key] !== undefined) {
-                    el.innerHTML = translations[lang][key];
-                }
-            });
-            document.querySelectorAll('.language-btn').forEach(btn => {
-                const on = btn.getAttribute('data-lang') === lang;
-                btn.classList.toggle('active', on);
-                btn.setAttribute('aria-pressed', on);
-            });
-            localStorage.setItem('preferred-language', lang);
-            // voz do hero acompanha o idioma (clone nativo PT/EN)
-            const heroAudio = document.getElementById('hero-audio');
-            if (heroAudio) {
-                const src = lang === 'en' ? 'assets/hero-vo-en.mp3' : 'assets/hero-vo.mp3';
-                if (!heroAudio.getAttribute('src').endsWith(src)) {
-                    const estavaTocando = !heroAudio.paused && !heroAudio.ended;
-                    heroAudio.pause();
-                    heroAudio.setAttribute('src', src);
-                    heroAudio.load();
-                    if (estavaTocando) heroAudio.play().catch(() => {});
-                }
-            }
-            // re-sync voice label with play/pause state
-            syncVoiceLabel();
-        }
-
-        // ---- Voz clonada (autoplay com fallback de primeiro gesto) ----
-        const audio = document.getElementById('hero-audio');
-        const voiceBtn = document.getElementById('voice-btn');
-        const voiceLabel = document.getElementById('voice-label');
-        function currentLang() { return localStorage.getItem('preferred-language') || 'pt'; }
-        function syncVoiceLabel() {
-            if (!voiceLabel) return;
-            const lang = currentLang();
-            const playing = audio && !audio.paused && !audio.ended;
-            voiceLabel.textContent = translations[lang][playing ? 'voice-pause' : 'voice-play'];
-            if (voiceBtn) voiceBtn.setAttribute('aria-pressed', String(playing));
-        }
-        if (voiceBtn && audio) {
-            let userPaused = false;
-            // só eventos que concedem user activation (pointerdown/touchstart/wheel não contam
-            // no Chrome: o play() era rejeitado no 1º gesto e, com {once}, nunca rearmava)
-            const gestureEvents = ['pointerup', 'touchend', 'keydown', 'click'];
-            function removeGestureListeners() {
-                gestureEvents.forEach(ev => document.removeEventListener(ev, onFirstGesture));
-            }
-            function onFirstGesture(e) {
-                if (e && e.target && voiceBtn.contains(e.target)) { removeGestureListeners(); return; } // clique no próprio botão: o handler de click decide
-                if (userPaused || !audio.paused) { removeGestureListeners(); return; }
-                audio.play().then(removeGestureListeners).catch(() => {}); // falhou: segue armado pro próximo gesto
-            }
-            function armGestureListeners() {
-                gestureEvents.forEach(ev => document.addEventListener(ev, onFirstGesture, { passive: true }));
-            }
-            voiceBtn.addEventListener('click', () => {
-                if (audio.paused) { userPaused = false; audio.play().catch(() => {}); }
-                else { userPaused = true; audio.pause(); } // pausou: não re-armar
-            });
-            audio.addEventListener('play', () => { voiceBtn.classList.add('playing'); syncVoiceLabel(); });
-            audio.addEventListener('pause', () => { voiceBtn.classList.remove('playing'); syncVoiceLabel(); });
-            audio.addEventListener('ended', () => { voiceBtn.classList.remove('playing'); syncVoiceLabel(); });
-            // Fail-closed: so mostra o botao (e tenta autoplay) se o mp3 existir de fato
-            voiceBtn.style.display = 'none';
-            fetch(audio.getAttribute('src'), { method: 'HEAD' })
-                .then(r => {
-                    if (!r.ok) return;
-                    voiceBtn.style.display = 'inline-flex';
-                    // tenta tocar direto; se a politica de autoplay negar, toca no primeiro gesto
-                    audio.play().catch(() => { armGestureListeners(); });
-                })
-                .catch(() => {});
-        }
-
-        // ---- Giro dos ícones no toque (touchscreen não dispara :hover) ----
-        document.querySelectorAll('.contact-card, .skill-card, .cred').forEach(el => {
-            el.addEventListener('click', () => {
-                const svg = el.querySelector('svg');
-                if (!svg) return;
-                svg.classList.remove('spin-once'); void svg.offsetWidth; // reinicia a animação em taps seguidos
-                svg.classList.add('spin-once');
-            });
-        });
-
-        document.addEventListener('DOMContentLoaded', function() {
-            updateLanguage(localStorage.getItem('preferred-language') || 'pt');
-
-            document.querySelectorAll('.language-btn').forEach(btn => {
-                btn.addEventListener('click', () => updateLanguage(btn.getAttribute('data-lang')));
-            });
-
-            // Menu mobile
-            const navToggle = document.querySelector('.nav-toggle');
-            const navMain = document.querySelector('.nav-main');
-            if (navToggle && navMain) {
-                navToggle.addEventListener('click', () => {
-                    const active = navMain.classList.toggle('active');
-                    navToggle.classList.toggle('active');
-                    navToggle.setAttribute('aria-expanded', active);
-                });
-                document.querySelectorAll('.nav-link').forEach(link => {
-                    link.addEventListener('click', () => {
-                        navMain.classList.remove('active');
-                        navToggle.classList.remove('active');
-                        navToggle.setAttribute('aria-expanded', 'false');
-                    });
-                });
-            }
-
-            // Reveal on scroll
-            const io = new IntersectionObserver((entries, obs) => {
-                entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
-            }, { threshold: 0.12 });
-            document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-            // Carrossel de recomendações
-            const track = document.querySelector('.carousel-track');
-            if (track) {
-                const slides = Array.from(track.children);
-                const nextBtn = document.querySelector('.carousel-button.next');
-                const prevBtn = document.querySelector('.carousel-button.prev');
-                const indicators = Array.from(document.querySelectorAll('.carousel-indicators .indicator'));
-                let idx = 0;
-                function perView() {
-                    const w = window.innerWidth;
-                    if (w <= 680) return 1;
-                    if (w <= 1024) return 2;
-                    return 3;
-                }
-                function maxIdx() { return Math.max(0, slides.length - perView()); }
-                function update() {
-                    idx = Math.min(idx, maxIdx());
-                    const gap = 24;
-                    const slideW = slides[0].getBoundingClientRect().width + gap;
-                    track.style.transform = `translateX(-${slideW * idx}px)`;
-                    indicators.forEach((ind, i) => { ind.classList.toggle('active', i === idx); ind.style.display = i <= maxIdx() ? '' : 'none'; });
-                }
-                nextBtn && nextBtn.addEventListener('click', () => { if (idx < maxIdx()) { idx++; update(); } pauseThenResume(); });
-                prevBtn && prevBtn.addEventListener('click', () => { if (idx > 0) { idx--; update(); } pauseThenResume(); });
-                indicators.forEach((ind, i) => ind.addEventListener('click', () => { idx = Math.min(i, maxIdx()); update(); pauseThenResume(); }));
-                window.addEventListener('resize', update);
-                update();
-
-                // Autoplay em ping-pong (esquerda→direita→esquerda); pausa no hover e em interação manual
-                const carousel = document.querySelector('.recommendations-carousel');
-                const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-                let dir = 1, autoTimer = null, resumeTimer = null;
-                function tick() {
-                    if (maxIdx() === 0) return;
-                    if (idx >= maxIdx()) dir = -1;
-                    else if (idx <= 0) dir = 1;
-                    idx += dir;
-                    update();
-                }
-                function startAuto() { if (reduceMotion || autoTimer) return; autoTimer = setInterval(tick, 4500); }
-                function stopAuto() { clearInterval(autoTimer); autoTimer = null; }
-                function pauseThenResume() { stopAuto(); clearTimeout(resumeTimer); resumeTimer = setTimeout(startAuto, 9000); }
-                if (carousel) {
-                    carousel.addEventListener('mouseenter', stopAuto);
-                    carousel.addEventListener('mouseleave', () => { clearTimeout(resumeTimer); startAuto(); });
-                    carousel.addEventListener('touchstart', pauseThenResume, { passive: true });
-                }
-                document.addEventListener('visibilitychange', () => { document.hidden ? stopAuto() : startAuto(); });
-                startAuto();
-            }
-        });
-
-    </script>
+document.querySelectorAll('[data-lang]').forEach(btn => btn.addEventListener('click', () => {
+    updateLanguage(btn.dataset.lang);
+    try { localStorage.setItem('preferred-language', language); } catch { /* Storage is optional. */ }
+}));
+menu.addEventListener('click', () => {
+    const open = menu.getAttribute('aria-expanded') !== 'true';
+    setMenu(open);
+    if (open) nav.querySelector('a').focus();
+});
+document.querySelector('.site-header').addEventListener('focusout', event => {
+    if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setMenu(false);
+});
+nav.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link && nav.classList.contains('open')) {
+        setMenu(false);
+        document.querySelector(link.hash).focus();
+    }
+});
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && nav.classList.contains('open')) {
+        setMenu(false);
+        menu.focus();
+    }
+});
+matchMedia('(min-width: 56.01rem)').addEventListener('change', () => setMenu(false));
+voice.addEventListener('click', () => {
+    if (audio.paused) audio.play().catch(syncVoice);
+    else audio.pause();
+});
+['play', 'pause', 'ended', 'error'].forEach(event => audio.addEventListener(event, syncVoice));
+document.getElementById('quote-prev').addEventListener('click', () => showQuote(currentQuote - 1));
+document.getElementById('quote-next').addEventListener('click', () => showQuote(currentQuote + 1));
+try { language = localStorage.getItem('preferred-language') || 'pt'; } catch { /* Use Portuguese by default. */ }
+updateLanguage(language);
+showQuote(0);
+root.classList.add('enhanced');
+</script>
 </body>
 </html>

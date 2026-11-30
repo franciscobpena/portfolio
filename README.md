@@ -1,13 +1,14 @@
-# Portfólio — Francisco Pena
+# Portfólio — Francisco Bahia Pena
 
-Portfólio profissional de Francisco Pena — engenheiro de processos e IA, Black Belt Lean Six Sigma.
-Mostra como venho aplicando IA junto com métodos de processo (Lean) pra escalar eficiência em operações reais.
+Portfólio profissional de Francisco Bahia Pena, consultor de processos e projetos.
+Posicionamento: transformação digital, automação e IA aplicada, Lean Six Sigma Black Belt.
+O texto público usa só fato conferido: resultado medido, sem cargo inflado.
 
 ## Stack
 Site estático de página única (`index.html`): HTML + CSS inline + JS vanilla. Sem build.
 - Fontes: Archivo (display), Inter (corpo), JetBrains Mono (números) via Google Fonts.
 - i18n PT/EN via objeto `translations` + atributos `data-key`.
-- Identidade dark (paleta LUZ). Fundo do hero gerado no Higgsfield (`images/hero-bg.webp`).
+- Identidade dark, acento latão sobre tinta. Fundo do hero em `images/hero-bg.webp`.
 - Botão de voz clonada (click-to-play) no hero: `assets/hero-vo.mp3`.
 
 ## Rodar local
