@@ -1,0 +1,25 @@
+# Francisco Bahia Pena
+
+> Especialista em Processos e Transformação Digital, com foco em excelência operacional, PMO e portfólio de projetos, Power Platform e IA generativa. Lean Six Sigma Black Belt. Mais de 10 anos em saúde, serviços financeiros, tecnologia e indústria. Baseado em São Paulo e Belo Horizonte.
+
+## Links
+- [Portfólio](https://francisco-pena-lean-ia.vercel.app/): trajetória, resultados e credenciais, em português e inglês.
+- [LinkedIn](https://www.linkedin.com/in/franciscobahiapena/): perfil profissional.
+- [Currículo (PDF)](https://francisco-pena-lean-ia.vercel.app/assets/curriculo-francisco-bahia-pena.pdf)
+
+## Resultados registrados
+- Apex Group: estruturou a área de Projetos e Qualidade (PMO) e liderou o time, com governança e KPIs para mais de 50 iniciativas.
+- Dasa: estruturou o Programa de Excelência Operacional (mais de 12 projetos, economia aproximada de R$ 5 milhões por ano) e os OKRs e KPIs de mais de 30 produtos digitais em 57 squads.
+- Meta: reduziu em 50% as rejeições de custos no fechamento contábil, em um produto de apontamento de horas com mais de 900 usuários por dia.
+- SABESP (desde setembro de 2026): gestão do portfólio de projetos em Power Platform, com app em uso pelo PMO e pelos gerentes e fluxos do Power Automate para aprovação, replanejamento e status semanal.
+- BP, PROADI-SUS Lean nas Emergências: app de setup de leitos (redução declarada de 20% no tempo de setup) e sistema de gestão Lean para 4 hospitais públicos, com IA generativa na extração de dados.
+- SETA: diagnóstico, mapeamento e redesenho de processos em Banco Fibra, VR Benefícios, Puravida e MRS Logística.
+
+## Competências
+Excelência operacional, melhoria contínua, Lean Six Sigma Black Belt, mapeamento e redesenho de processos, BPMN, PMO, gestão de portfólio de projetos, OKRs e KPIs, Power Apps, Power Automate, SharePoint, Power BI, SQL, IA generativa.
+
+## Formação
+Pós-graduação em Analytics e IA (FIA Business School), Pós-graduação em Qualidade e Produtividade (USP, Fundação Vanzolini), Engenharia Metalúrgica (UFOP).
+
+## Nota
+Os resultados da BP com a marca "declarado" são informados pelo autor, sem auditoria independente.
